@@ -1,10 +1,3 @@
-shot 02-list
-shot 03-menu
-shot 04-forward
-build is running
-deprecated: use kind instead [#DeprecatedDeclaration]
-101 |         package.dependencies.append(.package(name: "TelegramEngine", path: engine))
-102 |         for target in package.targets {
-
-[#DeprecatedDeclaration]: <https://docs.swift.org/compiler/documentation/diagnostics/deprecated-declaration>
-exit 0 after 10 s, command e63d16878552da3197a9f17af8c9cd163faf249b
+shot 05-attached
+shot 06-confirm
+exit 0 after 9 s, command 9128274c4a2140eb83a5479d9afb3efee5ea5585
