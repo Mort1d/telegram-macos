@@ -1,0 +1,56 @@
+/dev/root       145G   58G   87G  40% /
+ M submodules/telegram-ios
+?? build.log
+was 22358d63989bc6c8b3acfacee267e2be8b2439d5
+git@github.com: Permission denied (publickey).
+fatal: Could not read from remote repository.
+
+Please make sure you have the correct access rights
+and the repository exists.
+git@github.com: Permission denied (publickey).
+fatal: Could not read from remote repository.
+
+Please make sure you have the correct access rights
+and the repository exists.
+Errors during submodule fetch:
+	packages/Loom
+	packages/Loom
+git@github.com: Permission denied (publickey).
+fatal: Could not read from remote repository.
+
+Please make sure you have the correct access rights
+and the repository exists.
+git@github.com: Permission denied (publickey).
+fatal: Could not read from remote repository.
+
+Please make sure you have the correct access rights
+and the repository exists.
+Errors during submodule fetch:
+	packages/Loom
+	packages/Loom
+git@github.com: Permission denied (publickey).
+fatal: Could not read from remote repository.
+
+Please make sure you have the correct access rights
+and the repository exists.
+git@github.com: Permission denied (publickey).
+fatal: Could not read from remote repository.
+
+Please make sure you have the correct access rights
+and the repository exists.
+Errors during submodule fetch:
+	packages/Loom
+	packages/Loom
+tree ad5ec317298a0ce79272fa85a7631a216c1972ff 2026-12-27T09:08:55+04:00
++411869a86767ef95c17ab6398cb04ed27016e7f1 packages/Loom (411869a)
+ packages/Loom                                                     | 2 +-
+ .../Sources/TelegramHelpers/OfflineAccountSeed.swift              | 8 ++++----
+ 2 files changed, 5 insertions(+), 5 deletions(-)
+build of loom: exit 1, 10 s
+ 82 | #if os(macOS)
+ 83 |     package.products.removeAll { ["LoomAppsHost", "loom-app-host"].contains($0.name) }
+
+[#DeprecatedDeclaration]: <https://docs.swift.org/compiler/documentation/diagnostics/deprecated-declaration>
+--only-app needs the helpers of the same sources, and these are missing or older: CallAudioService, CallPartsService, CallVideoService, DocumentService, DocumentFastService, DocumentRecognitionService, ImageDecodeService, LiveCaptionsService, loom-app-host, LoomAssetService, LoomCompileService, MediaDecodeService, MediaDecodeStandbyService, ModelPreviewService, LottieRenderService, CodeHighlightService. Run build.py once without it
+-rwxr-xr-x 1 runner runner 992214496 Dec 27 04:46 packages/TelegramHost/.build/debug/Telegram
+exit 0 after 53 s, command 83a94f6aea21e33daa0bc2cb09075af849042ee6
