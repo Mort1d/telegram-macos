@@ -1,56 +1,33 @@
-/dev/root       145G   58G   87G  40% /
+tree 154e390518261fafcae569ad07ef5e20182aebfb 2026-12-27T08:40:30+04:00
+ 411869a86767ef95c17ab6398cb04ed27016e7f1 packages/Loom (411869a)
  M submodules/telegram-ios
 ?? build.log
-was 22358d63989bc6c8b3acfacee267e2be8b2439d5
-git@github.com: Permission denied (publickey).
-fatal: Could not read from remote repository.
-
-Please make sure you have the correct access rights
-and the repository exists.
-git@github.com: Permission denied (publickey).
-fatal: Could not read from remote repository.
-
-Please make sure you have the correct access rights
-and the repository exists.
-Errors during submodule fetch:
-	packages/Loom
-	packages/Loom
-git@github.com: Permission denied (publickey).
-fatal: Could not read from remote repository.
-
-Please make sure you have the correct access rights
-and the repository exists.
-git@github.com: Permission denied (publickey).
-fatal: Could not read from remote repository.
-
-Please make sure you have the correct access rights
-and the repository exists.
-Errors during submodule fetch:
-	packages/Loom
-	packages/Loom
-git@github.com: Permission denied (publickey).
-fatal: Could not read from remote repository.
-
-Please make sure you have the correct access rights
-and the repository exists.
-git@github.com: Permission denied (publickey).
-fatal: Could not read from remote repository.
-
-Please make sure you have the correct access rights
-and the repository exists.
-Errors during submodule fetch:
-	packages/Loom
-	packages/Loom
-tree ad5ec317298a0ce79272fa85a7631a216c1972ff 2026-12-27T09:08:55+04:00
-+411869a86767ef95c17ab6398cb04ed27016e7f1 packages/Loom (411869a)
- packages/Loom                                                     | 2 +-
  .../Sources/TelegramHelpers/OfflineAccountSeed.swift              | 8 ++++----
- 2 files changed, 5 insertions(+), 5 deletions(-)
-build of loom: exit 1, 10 s
- 82 | #if os(macOS)
- 83 |     package.products.removeAll { ["LoomAppsHost", "loom-app-host"].contains($0.name) }
-
-[#DeprecatedDeclaration]: <https://docs.swift.org/compiler/documentation/diagnostics/deprecated-declaration>
---only-app needs the helpers of the same sources, and these are missing or older: CallAudioService, CallPartsService, CallVideoService, DocumentService, DocumentFastService, DocumentRecognitionService, ImageDecodeService, LiveCaptionsService, loom-app-host, LoomAssetService, LoomCompileService, MediaDecodeService, MediaDecodeStandbyService, ModelPreviewService, LottieRenderService, CodeHighlightService. Run build.py once without it
--rwxr-xr-x 1 runner runner 992214496 Dec 27 04:46 packages/TelegramHost/.build/debug/Telegram
-exit 0 after 53 s, command 83a94f6aea21e33daa0bc2cb09075af849042ee6
+ 1 file changed, 4 insertions(+), 4 deletions(-)
+build of loom: exit 0, 1874 s
+  Downloaded thiserror v1.0.69
+  Downloaded thiserror-impl v1.0.69
+  Downloaded thiserror-impl v2.0.17
+  Downloaded thiserror v2.0.17
+  Downloaded thiserror v2.0.21
+  Downloaded thiserror-impl v2.0.21
+  Downloaded quick-error v2.0.1
+  Downloaded quick-error v1.2.3
+[63/1519] Building CXX object CMakeFiles/tg_owt.dir/build/x64/sources/tg_owt/src/api/rtc_error.cc.o
+[647/1519] Building CXX object CMakeFiles/tg_owt.dir/build/x64/sources/tg_owt/src/modules/rtp_rtcp/source/forward_error_correction_internal.cc.o
+[650/1519] Building CXX object CMakeFiles/tg_owt.dir/build/x64/sources/tg_owt/src/modules/rtp_rtcp/source/forward_error_correction.cc.o
+[735/1519] Building CXX object CMakeFiles/tg_owt.dir/build/x64/sources/tg_owt/src/modules/sframe/sframe_decrypt_error_reporter.cc.o
+[776/1519] Building CXX object CMakeFiles/tg_owt.dir/build/x64/sources/tg_owt/src/modules/video_coding/include/video_error_codes_utils.cc.o
+[824/1519] Building CXX object CMakeFiles/tg_owt.dir/build/x64/sources/tg_owt/src/net/dcsctp/packet/chunk/error_chunk.cc.o
+[839/1519] Building CXX object CMakeFiles/tg_owt.dir/build/x64/sources/tg_owt/src/net/dcsctp/packet/error_cause/cookie_received_while_shutting_down_cause.cc.o
+[840/1519] Building CXX object CMakeFiles/tg_owt.dir/build/x64/sources/tg_owt/src/net/dcsctp/packet/error_cause/error_cause.cc.o
+[841/1519] Building CXX object CMakeFiles/tg_owt.dir/build/x64/sources/tg_owt/src/net/dcsctp/packet/error_cause/invalid_mandatory_parameter_cause.cc.o
+[842/1519] Building CXX object CMakeFiles/tg_owt.dir/build/x64/sources/tg_owt/src/net/dcsctp/packet/error_cause/invalid_stream_identifier_cause.cc.o
+[843/1519] Building CXX object CMakeFiles/tg_owt.dir/build/x64/sources/tg_owt/src/net/dcsctp/packet/error_cause/missing_mandatory_parameter_cause.cc.o
+[844/1519] Building CXX object CMakeFiles/tg_owt.dir/build/x64/sources/tg_owt/src/net/dcsctp/packet/error_cause/no_user_data_cause.cc.o
+grep: write error: Broken pipe
+  Downloaded gtk v0.18.2
+    Finished `release` profile [optimized] target(s) in 0.94s
+/home/runner/work/telegram-macos/telegram-macos/packages/TelegramHost/.build/out/Products/Debug-linux-x86_64/Telegram
+-rwxr-xr-x 1 runner runner 992159312 Dec 27 05:48 packages/TelegramHost/.build/debug/Telegram
+exit 0 after 1875 s, command a2a986d0ae1195e381ac275127cf09b71c1f4417
