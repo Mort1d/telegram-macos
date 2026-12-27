@@ -1,0 +1,153 @@
+The system keyring can't keep the key of the databases, so /home/runner/run-before1/root holds it unprotected
+2026-12-27 05:57:58.700 Telegram[93996:13ff76c0] OfflineAccountSeed: switched to the offline account
+2026-12-27 05:57:59.220 Telegram[93996:10ff46c0] Loom checkout prelude: 1557:79: expected identifier
+2026-12-27 05:58:17.930 Telegram[93996:bfef6c0] Loom checkout channel.eventlog.message: no views
+2026-12-27 05:58:19.068 Telegram[93996:bfef6c0] Loom checkout chat.header.part.bar: no views
+2026-12-27 05:58:19.078 Telegram[93996:bfef6c0] Loom checkout chat.header.part.common: no views
+2026-12-27 05:58:19.090 Telegram[93996:bfef6c0] Loom checkout chat.header.part.groupcall: no views
+2026-12-27 05:58:19.103 Telegram[93996:bfef6c0] Loom checkout chat.header.part.layout: no views
+2026-12-27 05:58:19.126 Telegram[93996:bfef6c0] Loom checkout chat.header.part.panelcontent: no views
+2026-12-27 05:58:19.138 Telegram[93996:bfef6c0] Loom checkout chat.header.part.paneldata: no views
+2026-12-27 05:58:19.185 Telegram[93996:bfef6c0] Loom checkout chat.header.part.panels: no views
+2026-12-27 05:58:19.209 Telegram[93996:bfef6c0] Loom checkout chat.header.part.search: no views
+2026-12-27 05:58:19.259 Telegram[93996:bfef6c0] Loom checkout chat.header.part.title: no views
+2026-12-27 05:58:19.803 Telegram[93996:bfef6c0] Loom checkout chat.header.title.parts: no views
+2026-12-27 05:58:19.994 Telegram[93996:bfef6c0] Loom checkout chat.history.below-layout: no views
+2026-12-27 05:58:20.037 Telegram[93996:bfef6c0] Loom checkout chat.history.content-fallback.label.view: no views
+2026-12-27 05:58:20.120 Telegram[93996:bfef6c0] Loom checkout chat.history.date-pill.layout: no views
+2026-12-27 05:58:20.136 Telegram[93996:bfef6c0] Loom checkout chat.history.drawn.appupdate: no views
+2026-12-27 05:58:20.194 Telegram[93996:bfef6c0] Loom checkout chat.history.drawn.audio: no views
+2026-12-27 05:58:20.268 Telegram[93996:bfef6c0] Loom checkout chat.history.drawn.bubble: no views
+2026-12-27 05:58:20.287 Telegram[93996:bfef6c0] Loom checkout chat.history.drawn.chrome: no views
+2026-12-27 05:58:20.297 Telegram[93996:bfef6c0] Loom checkout chat.history.drawn.hosttext: no views
+2026-12-27 05:58:20.319 Telegram[93996:bfef6c0] Loom checkout chat.history.drawn.interaction: no views
+2026-12-27 05:58:20.328 Telegram[93996:bfef6c0] Loom checkout chat.history.drawn.markup: no views
+2026-12-27 05:58:20.337 Telegram[93996:bfef6c0] Loom checkout chat.history.drawn.poll: no views
+2026-12-27 05:58:20.369 Telegram[93996:bfef6c0] Loom checkout chat.history.drawn.reactions: no views
+2026-12-27 05:58:20.378 Telegram[93996:bfef6c0] Loom checkout chat.history.drawn.reply: no views
+2026-12-27 05:58:20.437 Telegram[93996:bfef6c0] Loom checkout chat.history.drawn.rich: no views
+2026-12-27 05:58:20.450 Telegram[93996:bfef6c0] Loom checkout chat.history.drawn.richtext: no views
+2026-12-27 05:58:20.491 Telegram[93996:bfef6c0] Loom checkout chat.history.drawn.service: no views
+2026-12-27 05:58:20.521 Telegram[93996:bfef6c0] Loom checkout chat.history.drawn.sticker: no views
+2026-12-27 05:58:20.531 Telegram[93996:bfef6c0] Loom checkout chat.history.drawn.surface: no views
+2026-12-27 05:58:20.540 Telegram[93996:bfef6c0] Loom checkout chat.history.drawn.thinking: no views
+2026-12-27 05:58:20.572 Telegram[93996:bfef6c0] Loom checkout chat.history.drawn.visual: no views
+2026-12-27 05:58:20.622 Telegram[93996:bfef6c0] Loom checkout chat.history.drawn.webpage: no views
+2026-12-27 05:58:20.636 Telegram[93996:bfef6c0] Loom checkout chat.history.empty.view: no views
+2026-12-27 05:58:20.658 Telegram[93996:bfef6c0] Loom checkout chat.history.forward-layout: no views
+2026-12-27 05:58:20.667 Telegram[93996:bfef6c0] Loom checkout chat.history.full-date: no views
+2026-12-27 05:58:20.677 Telegram[93996:bfef6c0] Loom checkout chat.history.header.frames: no views
+2026-12-27 05:58:20.960 Telegram[93996:bfef6c0] Loom checkout chat.history.media-format: no views
+2026-12-27 05:58:20.973 Telegram[93996:bfef6c0] Loom checkout chat.history.media-layout: no views
+2026-12-27 05:58:21.018 Telegram[93996:bfef6c0] Loom checkout chat.history.pins.view: no views
+2026-12-27 05:58:21.031 Telegram[93996:bfef6c0] Loom checkout chat.history.poll-layout: no views
+2026-12-27 05:58:21.083 Telegram[93996:bfef6c0] Loom checkout chat.history.press: no views
+2026-12-27 05:58:21.263 Telegram[93996:bfef6c0] Loom checkout chat.history.text-layout: no views
+2026-12-27 05:58:21.285 Telegram[93996:bfef6c0] Loom checkout chat.history.topic-separator.layout: no views
+2026-12-27 05:58:21.327 Telegram[93996:bfef6c0] Loom checkout chat.history.topic-separator.view: no views
+2026-12-27 05:58:21.405 Telegram[93996:bfef6c0] Loom checkout chat.history.warning.geometry: no views
+2026-12-27 05:58:21.449 Telegram[93996:bfef6c0] Loom checkout chat.input.accessory.view: no views
+2026-12-27 05:58:21.482 Telegram[93996:bfef6c0] Loom checkout chat.input.actionchips.view: no views
+2026-12-27 05:58:21.509 Telegram[93996:bfef6c0] Loom checkout chat.input.airewrite.view: no views
+2026-12-27 05:58:21.521 Telegram[93996:bfef6c0] Loom checkout chat.input.attach.menu.logic: no views
+2026-12-27 05:58:21.531 Telegram[93996:bfef6c0] Loom checkout chat.input.bar: no views
+2026-12-27 05:58:21.563 Telegram[93996:bfef6c0] Loom checkout chat.input.botmenu.view: no views
+2026-12-27 05:58:21.593 Telegram[93996:bfef6c0] Loom checkout chat.input.chips.view: no views
+2026-12-27 05:58:21.626 Telegram[93996:bfef6c0] Loom checkout chat.input.dictation.enhance.view: no views
+2026-12-27 05:58:21.636 Telegram[93996:bfef6c0] Loom checkout chat.input.dictation.items: no views
+2026-12-27 05:58:21.666 Telegram[93996:bfef6c0] Loom checkout chat.input.effect.artwork: no views
+2026-12-27 05:58:21.725 Telegram[93996:bfef6c0] Loom checkout chat.input.fieldbuttons.view: no views
+2026-12-27 05:58:21.755 Telegram[93996:bfef6c0] Loom checkout chat.input.iconbutton.view: no views
+2026-12-27 05:58:21.787 Telegram[93996:bfef6c0] Loom checkout chat.input.keyboard.view: no views
+2026-12-27 05:58:21.798 Telegram[93996:bfef6c0] Loom checkout chat.input.motion: no views
+2026-12-27 05:58:21.911 Telegram[93996:bfef6c0] Loom checkout chat.input.news.motion: no views
+2026-12-27 05:58:21.945 Telegram[93996:bfef6c0] Loom checkout chat.input.news.view: no views
+2026-12-27 05:58:22.086 Telegram[93996:bfef6c0] Loom checkout chat.input.recording.overlay.view: no views
+2026-12-27 05:58:22.177 Telegram[93996:bfef6c0] Loom checkout chat.input.recording.panel.view: no views
+2026-12-27 05:58:22.193 Telegram[93996:bfef6c0] Loom checkout chat.input.recording.trim.view: no views
+2026-12-27 05:58:22.211 Telegram[93996:bfef6c0] Loom checkout chat.input.recording.view: no views
+2026-12-27 05:58:22.315 Telegram[93996:bfef6c0] Loom checkout chat.input.selection.logic: no views
+2026-12-27 05:58:22.348 Telegram[93996:bfef6c0] Loom checkout chat.input.selection.view: no views
+2026-12-27 05:58:22.395 Telegram[93996:bfef6c0] Loom checkout chat.input.send.view: no views
+2026-12-27 05:58:22.496 Telegram[93996:bfef6c0] Loom checkout chat.input.sendas.presentation: no views
+2026-12-27 05:58:22.536 Telegram[93996:bfef6c0] Loom checkout chat.input.sendas.view: no views
+2026-12-27 05:58:22.572 Telegram[93996:bfef6c0] Loom checkout chat.input.sendcluster.view: no views
+2026-12-27 05:58:22.630 Telegram[93996:bfef6c0] Loom checkout chat.input.staged.view: no views
+2026-12-27 05:58:22.714 Telegram[93996:bfef6c0] Loom checkout chat.input.state.chrome.view: no views
+2026-12-27 05:58:22.747 Telegram[93996:bfef6c0] Loom checkout chat.input.state.view: no views
+2026-12-27 05:58:22.781 Telegram[93996:bfef6c0] Loom checkout chat.input.transcription.aura.view: no views
+2026-12-27 05:58:22.790 Telegram[93996:bfef6c0] Loom checkout chat.input.trimpill.view: no views
+2026-12-27 05:58:23.046 Telegram[93996:bfef6c0] Loom checkout chat.menu.shared: no views
+2026-12-27 05:58:23.143 Telegram[93996:bfef6c0] Loom checkout chat.monoforum.badge: no views
+2026-12-27 05:58:23.160 Telegram[93996:bfef6c0] Loom checkout chat.monoforum.order: no views
+2026-12-27 05:58:24.635 Telegram[93996:bfef6c0] Loom checkout chat.screen.chrome.view: no views
+2026-12-27 05:58:24.687 Telegram[93996:bfef6c0] Loom checkout chat.screen.topics.view: no views
+2026-12-27 05:58:25.322 Telegram[93996:bfef6c0] Loom checkout chat.video_message.layout: no views
+2026-12-27 05:58:25.400 Telegram[93996:bfef6c0] Loom checkout chatlist.banners: no views
+2026-12-27 05:58:25.576 Telegram[93996:bfef6c0] Loom checkout chatlist.downloads-capsule: no views
+2026-12-27 05:58:25.651 Telegram[93996:bfef6c0] Loom checkout chatlist.handwriting: no views
+2026-12-27 05:58:25.662 Telegram[93996:bfef6c0] Loom checkout chatlist.header-button.view: no views
+2026-12-27 05:58:25.694 Telegram[93996:bfef6c0] Loom checkout chatlist.header-plan: no views
+2026-12-27 05:58:25.704 Telegram[93996:bfef6c0] Loom checkout chatlist.moves: no views
+2026-12-27 05:58:25.725 Telegram[93996:bfef6c0] Loom checkout chatlist.removal-undo: no views
+2026-12-27 05:58:25.737 Telegram[93996:bfef6c0] Loom checkout chatlist.row-fields: no views
+2026-12-27 05:58:25.748 Telegram[93996:bfef6c0] Loom checkout chatlist.row-marks: no views
+2026-12-27 05:58:25.760 Telegram[93996:bfef6c0] Loom checkout chatlist.row-menu: no views
+2026-12-27 05:58:25.771 Telegram[93996:bfef6c0] Loom checkout chatlist.saved-peer.view: no views
+2026-12-27 05:58:25.894 Telegram[93996:bfef6c0] Loom checkout chatlist.search-logic: no views
+2026-12-27 05:58:25.918 Telegram[93996:bfef6c0] Loom checkout chatlist.shared: no views
+2026-12-27 05:58:25.968 Telegram[93996:bfef6c0] Loom checkout chatlist.swipes: no views
+2026-12-27 05:58:26.020 Telegram[93996:bfef6c0] Loom checkout compose.username_status: no views
+2026-12-27 05:58:26.276 Telegram[93996:bfef6c0] Loom checkout peermedia.drawn.rows: no views
+2026-12-27 05:58:27.059 Telegram[93996:10ff46c0] Loom checkout appearance.chatpreview.shared: no views
+2026-12-27 05:58:27.291 Telegram[93996:10ff46c0] Loom checkout developer.workspace.receipts.shared: no views
+2026-12-27 05:58:27.372 Telegram[93996:10ff46c0] Loom checkout notification.exceptions: no views
+2026-12-27 05:58:27.386 Telegram[93996:10ff46c0] Loom checkout notification.tones: no views
+2026-12-27 05:58:27.660 Telegram[93996:10ff46c0] Loom checkout sessions.shared: no views
+2026-12-27 05:58:28.176 Telegram[93996:10ff46c0] Loom checkout settings.color.shared: no views
+2026-12-27 05:58:28.268 Telegram[93996:10ff46c0] Loom checkout settings.developer.diagnostics: no views
+2026-12-27 05:58:28.499 Telegram[93996:10ff46c0] Loom checkout settings.intro: no views
+2026-12-27 05:58:28.837 Telegram[93996:10ff46c0] Loom checkout settings.namecolors: no views
+2026-12-27 05:58:29.121 Telegram[93996:10ff46c0] Loom checkout settings.peer-title.shared: no views
+2026-12-27 05:58:29.594 Telegram[93996:10ff46c0] Loom checkout settings.root.icons: no views
+2026-12-27 05:58:29.630 Telegram[93996:10ff46c0] Loom checkout settings.scale.shared: no views
+2026-12-27 05:58:29.680 Telegram[93996:10ff46c0] Loom checkout settings.search.catalog: no views
+2026-12-27 05:58:29.800 Telegram[93996:10ff46c0] Loom checkout settings.search.text: no views
+2026-12-27 05:58:29.963 Telegram[93996:10ff46c0] Loom checkout settings.selectcolor.purchase.shared: no views
+2026-12-27 05:58:30.306 Telegram[93996:10ff46c0] Loom checkout settings.twostep.shared: no views
+2026-12-27 05:58:30.352 Telegram[93996:10ff46c0] Loom checkout shortcuts.catalog: no views
+2026-12-27 05:58:30.544 Telegram[93996:10ff46c0] Loom checkout stickers.shared: no views
+2026-12-27 05:58:31.420 Telegram[93996:dff16c0] Loom checkout entertainment.duration: no views
+2026-12-27 05:58:31.467 Telegram[93996:dff16c0] Loom checkout entertainment.emoji.catalog: no views
+2026-12-27 05:58:31.486 Telegram[93996:dff16c0] Loom checkout entertainment.emoji.glyphs: no views
+2026-12-27 05:58:31.503 Telegram[93996:dff16c0] Loom checkout entertainment.emoji.item.rules: no views
+2026-12-27 05:58:31.520 Telegram[93996:dff16c0] Loom checkout entertainment.emoji.pack.geometry: no views
+2026-12-27 05:58:31.582 Telegram[93996:dff16c0] Loom checkout entertainment.emoji.search: no views
+2026-12-27 05:58:31.600 Telegram[93996:dff16c0] Loom checkout entertainment.panel.rules: no views
+2026-12-27 05:58:31.619 Telegram[93996:dff16c0] Loom checkout entertainment.panel.shared: no views
+2026-12-27 05:58:31.828 Telegram[93996:dff16c0] Loom checkout sticker-preview-size: no views
+2026-12-27 05:58:31.915 Telegram[93996:dff16c0] Loom checkout stickers.pack.rules: no views
+2026-12-27 05:58:36.078 Telegram[93996:adffd6c0] Loom checkout audio.playlist.presentation: no views
+2026-12-27 05:58:36.243 Telegram[93996:adffd6c0] Loom checkout boost.levels: no views
+2026-12-27 05:58:36.335 Telegram[93996:adffd6c0] Loom checkout calendar.month: no views
+2026-12-27 05:58:36.473 Telegram[93996:adffd6c0] Loom checkout channel.admin.errors: no views
+2026-12-27 05:58:36.484 Telegram[93996:adffd6c0] Loom checkout channel.admin.labels: no views
+2026-12-27 05:58:36.854 Telegram[93996:adffd6c0] Loom checkout feature.shared: no views
+2026-12-27 05:58:37.009 Telegram[93996:adffd6c0] Loom checkout select.peers.call: no views
+2026-12-27 05:58:37.027 Telegram[93996:adffd6c0] Loom checkout select.peers.row: no views
+2026-12-27 05:58:37.157 Telegram[93996:adffd6c0] Loom checkout sidebar.folder.actions: no views
+2026-12-27 05:58:37.230 Telegram[93996:adffd6c0] Loom checkout translate.languages: no views
+2026-12-27 05:58:40.748 Telegram[93996:43ac1540] emoji panel churn/s: layers created=1 reused=0 players created=0 destroyed=0
+2026-12-27 05:58:56.371 Telegram[93996:43ac1540] emoji panel churn/s: layers created=1 reused=0 players created=0 destroyed=0
+2026-12-27 05:59:08.506 Telegram[93996:43ac1540] emoji panel churn/s: layers created=1 reused=0 players created=0 destroyed=0
+2026-12-27 05:59:15.948 Telegram[93996:adffd6c0] Loom checkout chat.reactions.motion: no views
+2026-12-27 05:59:29.739 Telegram[93996:43ac1540] emoji panel churn/s: layers created=1 reused=0 players created=0 destroyed=0
+SQL error 1: no such table: t19 on SQL
+SQL error 1: no such table: t19 on SQL
+SQL error 1: no such table: t19 on SQL
+SQL error 1: no such table: t19 on SQL
+Rejected arguments for media.transferStatus (2 supplied)
+Rejected arguments for media.transferStatus (2 supplied)
+Rejected arguments for media.transferStatus (2 supplied)
+Rejected arguments for media.transferStatus (2 supplied)
+Rejected arguments for media.transferStatus (2 supplied)
