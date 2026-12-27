@@ -1,0 +1,91 @@
+warning: 'chatui': dependency 'imagedecodexpc' is not used by any target
+Test Suite 'Selected tests' started at 2026-12-27 05:18:59.804
+Test Suite 'ChatHistoryMediaModeTests' started at 2026-12-27 05:18:59.805
+Test Case 'ChatHistoryMediaModeTests.testChatClosedWhileAMessageIsBeingSentKeepsTheEdit' started at 2026-12-27 05:18:59.805
+SQL error 1: no such table: t19 on SQL
+SQL error 1: no such table: t19 on SQL
+SQL error 1: no such table: t19 on SQL
+SQL error 1: no such table: t19 on SQL
+Test Case 'ChatHistoryMediaModeTests.testChatClosedWhileAMessageIsBeingSentKeepsTheEdit' passed (2.495 seconds)
+Test Case 'ChatHistoryMediaModeTests.testEditingTheMessageAgainShowsTheRefusedText' started at 2026-12-27 05:19:02.300
+SQL error 1: no such table: t19 on SQL
+SQL error 1: no such table: t19 on SQL
+SQL error 1: no such table: t19 on SQL
+SQL error 1: no such table: t19 on SQL
+Test Case 'ChatHistoryMediaModeTests.testEditingTheMessageAgainShowsTheRefusedText' passed (1.021 seconds)
+Test Case 'ChatHistoryMediaModeTests.testRefusalFallbackPreviewCopyProtectionAndLifetime' started at 2026-12-27 05:19:03.321
+SQL error 1: no such table: t19 on SQL
+SQL error 1: no such table: t19 on SQL
+SQL error 1: no such table: t19 on SQL
+SQL error 1: no such table: t19 on SQL
+Test Case 'ChatHistoryMediaModeTests.testRefusalFallbackPreviewCopyProtectionAndLifetime' passed (0.091 seconds)
+Test Case 'ChatHistoryMediaModeTests.testRefusalWhileAMessageIsBeingSentKeepsTheEdit' started at 2026-12-27 05:19:03.411
+SQL error 1: no such table: t19 on SQL
+SQL error 1: no such table: t19 on SQL
+SQL error 1: no such table: t19 on SQL
+SQL error 1: no such table: t19 on SQL
+Test Case 'ChatHistoryMediaModeTests.testRefusalWhileAMessageIsBeingSentKeepsTheEdit' passed (1.547 seconds)
+Test Case 'ChatHistoryMediaModeTests.testRefusedCaptionComesBackWithTheReplacedPhoto' started at 2026-12-27 05:19:04.959
+SQL error 1: no such table: t19 on SQL
+SQL error 1: no such table: t19 on SQL
+SQL error 1: no such table: t19 on SQL
+SQL error 1: no such table: t19 on SQL
+Test Case 'ChatHistoryMediaModeTests.testRefusedCaptionComesBackWithTheReplacedPhoto' passed (1.001 seconds)
+Test Case 'ChatHistoryMediaModeTests.testRefusedEditComesBackWithItsTextAndTheReason' started at 2026-12-27 05:19:05.959
+SQL error 1: no such table: t19 on SQL
+SQL error 1: no such table: t19 on SQL
+SQL error 1: no such table: t19 on SQL
+SQL error 1: no such table: t19 on SQL
+Test Case 'ChatHistoryMediaModeTests.testRefusedEditComesBackWithItsTextAndTheReason' passed (0.988 seconds)
+Test Case 'ChatHistoryMediaModeTests.testRefusedEditDoesNotOpenUnderTheTypingHand' started at 2026-12-27 05:19:06.947
+SQL error 1: no such table: t19 on SQL
+SQL error 1: no such table: t19 on SQL
+SQL error 1: no such table: t19 on SQL
+SQL error 1: no such table: t19 on SQL
+Test Case 'ChatHistoryMediaModeTests.testRefusedEditDoesNotOpenUnderTheTypingHand' passed (1.835 seconds)
+Test Case 'ChatHistoryMediaModeTests.testRefusedEditOfAClosedChatComesBackWhenItOpens' started at 2026-12-27 05:19:08.782
+SQL error 1: no such table: t19 on SQL
+SQL error 1: no such table: t19 on SQL
+SQL error 1: no such table: t19 on SQL
+SQL error 1: no such table: t19 on SQL
+Test Case 'ChatHistoryMediaModeTests.testRefusedEditOfAClosedChatComesBackWhenItOpens' passed (2.012 seconds)
+Test Case 'ChatHistoryMediaModeTests.testRefusedEditOfADeletedMessageSaysSoAndClosesLikeAnyEditOfIt' started at 2026-12-27 05:19:10.794
+SQL error 1: no such table: t19 on SQL
+SQL error 1: no such table: t19 on SQL
+SQL error 1: no such table: t19 on SQL
+SQL error 1: no such table: t19 on SQL
+Test Case 'ChatHistoryMediaModeTests.testRefusedEditOfADeletedMessageSaysSoAndClosesLikeAnyEditOfIt' passed (1.296 seconds)
+Test Case 'ChatHistoryMediaModeTests.testRefusedEditStaysOutOfAHiddenChat' started at 2026-12-27 05:19:12.090
+SQL error 1: no such table: t19 on SQL
+SQL error 1: no such table: t19 on SQL
+SQL error 1: no such table: t19 on SQL
+SQL error 1: no such table: t19 on SQL
+Test Case 'ChatHistoryMediaModeTests.testRefusedEditStaysOutOfAHiddenChat' passed (0.929 seconds)
+Test Case 'ChatHistoryMediaModeTests.testRefusedEditWaitsForAnotherEdit' started at 2026-12-27 05:19:13.019
+SQL error 1: no such table: t19 on SQL
+SQL error 1: no such table: t19 on SQL
+SQL error 1: no such table: t19 on SQL
+SQL error 1: no such table: t19 on SQL
+Test Case 'ChatHistoryMediaModeTests.testRefusedEditWaitsForAnotherEdit' passed (1.138 seconds)
+Test Case 'ChatHistoryMediaModeTests.testRefusedEditWaitsUnderACoveringWindow' started at 2026-12-27 05:19:14.157
+SQL error 1: no such table: t19 on SQL
+SQL error 1: no such table: t19 on SQL
+SQL error 1: no such table: t19 on SQL
+SQL error 1: no such table: t19 on SQL
+Test Case 'ChatHistoryMediaModeTests.testRefusedEditWaitsUnderACoveringWindow' passed (1.006 seconds)
+Test Case 'ChatHistoryMediaModeTests.testTwoEditsRefusedInTheOtherOrderBothComeBack' started at 2026-12-27 05:19:15.163
+SQL error 1: no such table: t19 on SQL
+SQL error 1: no such table: t19 on SQL
+SQL error 1: no such table: t19 on SQL
+SQL error 1: no such table: t19 on SQL
+Test Case 'ChatHistoryMediaModeTests.testTwoEditsRefusedInTheOtherOrderBothComeBack' passed (1.234 seconds)
+Test Suite 'ChatHistoryMediaModeTests' passed at 2026-12-27 05:19:16.397
+	 Executed 13 tests, with 0 failures (0 unexpected) in 16.592 (16.592) seconds
+Test Suite 'Selected tests' passed at 2026-12-27 05:19:16.397
+	 Executed 13 tests, with 0 failures (0 unexpected) in 16.592 (16.592) seconds
+Test Suite 'Selected tests' started at 2026-12-27 05:19:16.429
+Test Suite 'Selected tests' passed at 2026-12-27 05:19:16.430
+	 Executed 0 tests, with 0 failures (0 unexpected) in 0.0 (0.0) seconds
+Test Suite 'Selected tests' started at 2026-12-27 05:19:16.449
+Test Suite 'Selected tests' passed at 2026-12-27 05:19:16.450
+	 Executed 0 tests, with 0 failures (0 unexpected) in 0.0 (0.0) seconds

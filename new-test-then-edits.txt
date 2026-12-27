@@ -1,0 +1,131 @@
+warning: 'chatui': dependency 'imagedecodexpc' is not used by any target
+Test Suite 'Selected tests' started at 2026-12-27 05:19:17.941
+Test Suite 'ChatHistoryMediaModeTests' started at 2026-12-27 05:19:17.942
+Test Case 'ChatHistoryMediaModeTests.testAForwardAndAnArticleKeepThePriceTheRepeatAndTheSilence' started at 2026-12-27 05:19:17.942
+SQL error 1: no such table: t19 on SQL
+SQL error 1: no such table: t19 on SQL
+SQL error 1: no such table: t19 on SQL
+SQL error 1: no such table: t19 on SQL
+SQL error 1: no such table: t19 on SQL
+SQL error 1: no such table: t19 on SQL
+SQL error 1: no such table: t19 on SQL
+SQL error 1: no such table: t19 on SQL
+SQL error 1: no such table: t19 on SQL
+SQL error 1: no such table: t19 on SQL
+SQL error 1: no such table: t19 on SQL
+SQL error 1: no such table: t19 on SQL
+SQL error 1: no such table: t19 on SQL
+SQL error 1: no such table: t19 on SQL
+SQL error 1: no such table: t19 on SQL
+SQL error 1: no such table: t19 on SQL
+Test Case 'ChatHistoryMediaModeTests.testAForwardAndAnArticleKeepThePriceTheRepeatAndTheSilence' passed (3.839 seconds)
+Test Case 'ChatHistoryMediaModeTests.testChatClosedWhileAMessageIsBeingSentKeepsTheEdit' started at 2026-12-27 05:19:21.781
+SQL error 1: no such table: t19 on SQL
+SQL error 1: no such table: t19 on SQL
+SQL error 1: no such table: t19 on SQL
+SQL error 1: no such table: t19 on SQL
+/home/runner/work/telegram-macos/telegram-macos/packages/ChatUI/Tests/ChatUITests/ChatRefusedEditTests.swift:212: error: ChatHistoryMediaModeTests.testChatClosedWhileAMessageIsBeingSentKeepsTheEdit : XCTAssertEqual failed: ("0") is not equal to ("1") - 
+/home/runner/work/telegram-macos/telegram-macos/packages/ChatUI/Tests/ChatUITests/ChatRefusedEditTests.swift:236: error: ChatHistoryMediaModeTests.testChatClosedWhileAMessageIsBeingSentKeepsTheEdit : XCTAssertTrue failed - 
+Test Case 'ChatHistoryMediaModeTests.testChatClosedWhileAMessageIsBeingSentKeepsTheEdit' failed (12.118 seconds)
+Test Case 'ChatHistoryMediaModeTests.testEditingTheMessageAgainShowsTheRefusedText' started at 2026-12-27 05:19:33.899
+SQL error 1: no such table: t19 on SQL
+SQL error 1: no such table: t19 on SQL
+SQL error 1: no such table: t19 on SQL
+SQL error 1: no such table: t19 on SQL
+/home/runner/work/telegram-macos/telegram-macos/packages/ChatUI/Tests/ChatUITests/ChatRefusedEditTests.swift:257: error: ChatHistoryMediaModeTests.testEditingTheMessageAgainShowsTheRefusedText : XCTAssertEqual failed: ("Optional("message 60")") is not equal to ("Optional("typed for ten minutes")") - 
+Test Case 'ChatHistoryMediaModeTests.testEditingTheMessageAgainShowsTheRefusedText' failed (1.144 seconds)
+Test Case 'ChatHistoryMediaModeTests.testRefusalFallbackPreviewCopyProtectionAndLifetime' started at 2026-12-27 05:19:35.042
+SQL error 1: no such table: t19 on SQL
+SQL error 1: no such table: t19 on SQL
+SQL error 1: no such table: t19 on SQL
+SQL error 1: no such table: t19 on SQL
+Test Case 'ChatHistoryMediaModeTests.testRefusalFallbackPreviewCopyProtectionAndLifetime' passed (0.165 seconds)
+Test Case 'ChatHistoryMediaModeTests.testRefusalWhileAMessageIsBeingSentKeepsTheEdit' started at 2026-12-27 05:19:35.207
+SQL error 1: no such table: t19 on SQL
+SQL error 1: no such table: t19 on SQL
+SQL error 1: no such table: t19 on SQL
+SQL error 1: no such table: t19 on SQL
+/home/runner/work/telegram-macos/telegram-macos/packages/ChatUI/Tests/ChatUITests/ChatRefusedEditTests.swift:212: error: ChatHistoryMediaModeTests.testRefusalWhileAMessageIsBeingSentKeepsTheEdit : XCTAssertEqual failed: ("0") is not equal to ("1") - 
+/home/runner/work/telegram-macos/telegram-macos/packages/ChatUI/Tests/ChatUITests/ChatRefusedEditTests.swift:225: error: ChatHistoryMediaModeTests.testRefusalWhileAMessageIsBeingSentKeepsTheEdit : XCTAssertEqual failed: ("Optional("message 60")") is not equal to ("Optional("typed for ten minutes")") - 
+Test Case 'ChatHistoryMediaModeTests.testRefusalWhileAMessageIsBeingSentKeepsTheEdit' failed (1.642 seconds)
+Test Case 'ChatHistoryMediaModeTests.testRefusedCaptionComesBackWithTheReplacedPhoto' started at 2026-12-27 05:19:36.849
+SQL error 1: no such table: t19 on SQL
+SQL error 1: no such table: t19 on SQL
+SQL error 1: no such table: t19 on SQL
+SQL error 1: no such table: t19 on SQL
+/home/runner/work/telegram-macos/telegram-macos/packages/ChatUI/Tests/ChatUITests/ChatRefusedEditTests.swift:154: error: ChatHistoryMediaModeTests.testRefusedCaptionComesBackWithTheReplacedPhoto : XCTAssertEqual failed: ("nil") is not equal to ("Optional("a new caption")") - 
+/home/runner/work/telegram-macos/telegram-macos/packages/ChatUI/Tests/ChatUITests/ChatRefusedEditTests.swift:155: error: ChatHistoryMediaModeTests.testRefusedCaptionComesBackWithTheReplacedPhoto : XCTAssertEqual failed: ("nil") is not equal to ("Optional(TelegramCore.RequestEditMessageMedia.update(TelegramCore.AnyMediaReference.standalone(media: TelegramCore.TelegramMediaImage)))") - 
+Test Case 'ChatHistoryMediaModeTests.testRefusedCaptionComesBackWithTheReplacedPhoto' failed (1.0 seconds)
+Test Case 'ChatHistoryMediaModeTests.testRefusedEditComesBackWithItsTextAndTheReason' started at 2026-12-27 05:19:37.849
+SQL error 1: no such table: t19 on SQL
+SQL error 1: no such table: t19 on SQL
+SQL error 1: no such table: t19 on SQL
+SQL error 1: no such table: t19 on SQL
+/home/runner/work/telegram-macos/telegram-macos/packages/ChatUI/Tests/ChatUITests/ChatRefusedEditTests.swift:114: error: ChatHistoryMediaModeTests.testRefusedEditComesBackWithItsTextAndTheReason : XCTAssertEqual failed: ("nil") is not equal to ("Optional("typed for ten minutes")") - 
+Test Case 'ChatHistoryMediaModeTests.testRefusedEditComesBackWithItsTextAndTheReason' failed (0.991 seconds)
+Test Case 'ChatHistoryMediaModeTests.testRefusedEditDoesNotOpenUnderTheTypingHand' started at 2026-12-27 05:19:38.840
+SQL error 1: no such table: t19 on SQL
+SQL error 1: no such table: t19 on SQL
+SQL error 1: no such table: t19 on SQL
+SQL error 1: no such table: t19 on SQL
+/home/runner/work/telegram-macos/telegram-macos/packages/ChatUI/Tests/ChatUITests/ChatRefusedEditTests.swift:187: error: ChatHistoryMediaModeTests.testRefusedEditDoesNotOpenUnderTheTypingHand : XCTAssertEqual failed: ("0") is not equal to ("1") - 
+/home/runner/work/telegram-macos/telegram-macos/packages/ChatUI/Tests/ChatUITests/ChatRefusedEditTests.swift:198: error: ChatHistoryMediaModeTests.testRefusedEditDoesNotOpenUnderTheTypingHand : XCTAssertEqual failed: ("1") is not equal to ("0") - 
+/home/runner/work/telegram-macos/telegram-macos/packages/ChatUI/Tests/ChatUITests/ChatRefusedEditTests.swift:200: error: ChatHistoryMediaModeTests.testRefusedEditDoesNotOpenUnderTheTypingHand : XCTAssertEqual failed: ("Optional("message 60")") is not equal to ("Optional("typed for ten minutes")") - 
+Test Case 'ChatHistoryMediaModeTests.testRefusedEditDoesNotOpenUnderTheTypingHand' failed (1.902 seconds)
+Test Case 'ChatHistoryMediaModeTests.testRefusedEditOfAClosedChatComesBackWhenItOpens' started at 2026-12-27 05:19:40.742
+SQL error 1: no such table: t19 on SQL
+SQL error 1: no such table: t19 on SQL
+SQL error 1: no such table: t19 on SQL
+SQL error 1: no such table: t19 on SQL
+/home/runner/work/telegram-macos/telegram-macos/packages/ChatUI/Tests/ChatUITests/ChatRefusedEditTests.swift:268: error: ChatHistoryMediaModeTests.testRefusedEditOfAClosedChatComesBackWhenItOpens : XCTAssertEqual failed: ("1") is not equal to ("0") - 
+/home/runner/work/telegram-macos/telegram-macos/packages/ChatUI/Tests/ChatUITests/ChatRefusedEditTests.swift:271: error: ChatHistoryMediaModeTests.testRefusedEditOfAClosedChatComesBackWhenItOpens : XCTAssertTrue failed - 
+Test Case 'ChatHistoryMediaModeTests.testRefusedEditOfAClosedChatComesBackWhenItOpens' failed (5.062 seconds)
+Test Case 'ChatHistoryMediaModeTests.testRefusedEditOfADeletedMessageSaysSoAndClosesLikeAnyEditOfIt' started at 2026-12-27 05:19:45.804
+SQL error 1: no such table: t19 on SQL
+SQL error 1: no such table: t19 on SQL
+SQL error 1: no such table: t19 on SQL
+SQL error 1: no such table: t19 on SQL
+Test Case 'ChatHistoryMediaModeTests.testRefusedEditOfADeletedMessageSaysSoAndClosesLikeAnyEditOfIt' passed (1.306 seconds)
+Test Case 'ChatHistoryMediaModeTests.testRefusedEditStaysOutOfAHiddenChat' started at 2026-12-27 05:19:47.110
+SQL error 1: no such table: t19 on SQL
+SQL error 1: no such table: t19 on SQL
+SQL error 1: no such table: t19 on SQL
+SQL error 1: no such table: t19 on SQL
+/home/runner/work/telegram-macos/telegram-macos/packages/ChatUI/Tests/ChatUITests/ChatRefusedEditTests.swift:294: error: ChatHistoryMediaModeTests.testRefusedEditStaysOutOfAHiddenChat : XCTAssertEqual failed: ("0") is not equal to ("1") - 
+Test Case 'ChatHistoryMediaModeTests.testRefusedEditStaysOutOfAHiddenChat' failed (0.983 seconds)
+Test Case 'ChatHistoryMediaModeTests.testRefusedEditWaitsForAnotherEdit' started at 2026-12-27 05:19:48.093
+SQL error 1: no such table: t19 on SQL
+SQL error 1: no such table: t19 on SQL
+SQL error 1: no such table: t19 on SQL
+SQL error 1: no such table: t19 on SQL
+/home/runner/work/telegram-macos/telegram-macos/packages/ChatUI/Tests/ChatUITests/ChatRefusedEditTests.swift:248: error: ChatHistoryMediaModeTests.testRefusedEditWaitsForAnotherEdit : XCTAssertTrue failed - 
+Test Case 'ChatHistoryMediaModeTests.testRefusedEditWaitsForAnotherEdit' failed (11.134 seconds)
+Test Case 'ChatHistoryMediaModeTests.testRefusedEditWaitsUnderACoveringWindow' started at 2026-12-27 05:19:59.227
+SQL error 1: no such table: t19 on SQL
+SQL error 1: no such table: t19 on SQL
+SQL error 1: no such table: t19 on SQL
+SQL error 1: no such table: t19 on SQL
+/home/runner/work/telegram-macos/telegram-macos/packages/ChatUI/Tests/ChatUITests/ChatRefusedEditTests.swift:283: error: ChatHistoryMediaModeTests.testRefusedEditWaitsUnderACoveringWindow : XCTAssertEqual failed: ("0") is not equal to ("1") - 
+/home/runner/work/telegram-macos/telegram-macos/packages/ChatUI/Tests/ChatUITests/ChatRefusedEditTests.swift:286: error: ChatHistoryMediaModeTests.testRefusedEditWaitsUnderACoveringWindow : XCTAssertTrue failed - 
+Test Case 'ChatHistoryMediaModeTests.testRefusedEditWaitsUnderACoveringWindow' failed (11.002 seconds)
+Test Case 'ChatHistoryMediaModeTests.testTwoEditsRefusedInTheOtherOrderBothComeBack' started at 2026-12-27 05:20:10.229
+SQL error 1: no such table: t19 on SQL
+SQL error 1: no such table: t19 on SQL
+SQL error 1: no such table: t19 on SQL
+SQL error 1: no such table: t19 on SQL
+/home/runner/work/telegram-macos/telegram-macos/packages/ChatUI/Tests/ChatUITests/ChatRefusedEditTests.swift:175: error: ChatHistoryMediaModeTests.testTwoEditsRefusedInTheOtherOrderBothComeBack : XCTAssertEqual failed: ("nil") is not equal to ("Optional("the second edit")") - 
+/home/runner/work/telegram-macos/telegram-macos/packages/ChatUI/Tests/ChatUITests/ChatRefusedEditTests.swift:177: error: ChatHistoryMediaModeTests.testTwoEditsRefusedInTheOtherOrderBothComeBack : XCTAssertEqual failed: ("nil") is not equal to ("Optional("the second edit")") - 
+/home/runner/work/telegram-macos/telegram-macos/packages/ChatUI/Tests/ChatUITests/ChatRefusedEditTests.swift:179: error: ChatHistoryMediaModeTests.testTwoEditsRefusedInTheOtherOrderBothComeBack : XCTAssertTrue failed - 
+Test Case 'ChatHistoryMediaModeTests.testTwoEditsRefusedInTheOtherOrderBothComeBack' failed (11.234 seconds)
+Test Suite 'ChatHistoryMediaModeTests' failed at 2026-12-27 05:20:21.463
+	 Executed 14 tests, with 20 failures (0 unexpected) in 63.52 (63.52) seconds
+Test Suite 'Selected tests' failed at 2026-12-27 05:20:21.463
+	 Executed 14 tests, with 20 failures (0 unexpected) in 63.52 (63.52) seconds
+Test Suite 'Selected tests' started at 2026-12-27 05:20:21.497
+Test Suite 'Selected tests' passed at 2026-12-27 05:20:21.498
+	 Executed 0 tests, with 0 failures (0 unexpected) in 0.0 (0.0) seconds
+Test Suite 'Selected tests' started at 2026-12-27 05:20:21.517
+Test Suite 'Selected tests' passed at 2026-12-27 05:20:21.518
+	 Executed 0 tests, with 0 failures (0 unexpected) in 0.0 (0.0) seconds
+Note: Some test targets reported failures:
+  - ChatUITests (XCTest)

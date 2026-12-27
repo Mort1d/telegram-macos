@@ -1,0 +1,97 @@
+warning: 'chatui': dependency 'imagedecodexpc' is not used by any target
+Test Suite 'Selected tests' started at 2026-12-27 05:20:23.015
+Test Suite 'ChatHistoryMediaModeTests' started at 2026-12-27 05:20:23.016
+Test Case 'ChatHistoryMediaModeTests.testAnInlineResultClearsItsQueryAndLeavesTheForwardUntilItsMessageIsGone' started at 2026-12-27 05:20:23.016
+SQL error 1: no such table: t19 on SQL
+SQL error 1: no such table: t19 on SQL
+SQL error 1: no such table: t19 on SQL
+SQL error 1: no such table: t19 on SQL
+Test Case 'ChatHistoryMediaModeTests.testAnInlineResultClearsItsQueryAndLeavesTheForwardUntilItsMessageIsGone' passed (3.035 seconds)
+Test Case 'ChatHistoryMediaModeTests.testChatClosedWhileAMessageIsBeingSentKeepsTheEdit' started at 2026-12-27 05:20:26.051
+SQL error 1: no such table: t19 on SQL
+SQL error 1: no such table: t19 on SQL
+SQL error 1: no such table: t19 on SQL
+SQL error 1: no such table: t19 on SQL
+Test Case 'ChatHistoryMediaModeTests.testChatClosedWhileAMessageIsBeingSentKeepsTheEdit' passed (2.06 seconds)
+Test Case 'ChatHistoryMediaModeTests.testEditingTheMessageAgainShowsTheRefusedText' started at 2026-12-27 05:20:28.111
+SQL error 1: no such table: t19 on SQL
+SQL error 1: no such table: t19 on SQL
+SQL error 1: no such table: t19 on SQL
+SQL error 1: no such table: t19 on SQL
+Test Case 'ChatHistoryMediaModeTests.testEditingTheMessageAgainShowsTheRefusedText' passed (1.001 seconds)
+Test Case 'ChatHistoryMediaModeTests.testRefusalFallbackPreviewCopyProtectionAndLifetime' started at 2026-12-27 05:20:29.112
+SQL error 1: no such table: t19 on SQL
+SQL error 1: no such table: t19 on SQL
+SQL error 1: no such table: t19 on SQL
+SQL error 1: no such table: t19 on SQL
+Test Case 'ChatHistoryMediaModeTests.testRefusalFallbackPreviewCopyProtectionAndLifetime' passed (0.088 seconds)
+Test Case 'ChatHistoryMediaModeTests.testRefusalWhileAMessageIsBeingSentKeepsTheEdit' started at 2026-12-27 05:20:29.200
+SQL error 1: no such table: t19 on SQL
+SQL error 1: no such table: t19 on SQL
+SQL error 1: no such table: t19 on SQL
+SQL error 1: no such table: t19 on SQL
+Test Case 'ChatHistoryMediaModeTests.testRefusalWhileAMessageIsBeingSentKeepsTheEdit' passed (1.532 seconds)
+Test Case 'ChatHistoryMediaModeTests.testRefusedCaptionComesBackWithTheReplacedPhoto' started at 2026-12-27 05:20:30.733
+SQL error 1: no such table: t19 on SQL
+SQL error 1: no such table: t19 on SQL
+SQL error 1: no such table: t19 on SQL
+SQL error 1: no such table: t19 on SQL
+Test Case 'ChatHistoryMediaModeTests.testRefusedCaptionComesBackWithTheReplacedPhoto' passed (0.993 seconds)
+Test Case 'ChatHistoryMediaModeTests.testRefusedEditComesBackWithItsTextAndTheReason' started at 2026-12-27 05:20:31.726
+SQL error 1: no such table: t19 on SQL
+SQL error 1: no such table: t19 on SQL
+SQL error 1: no such table: t19 on SQL
+SQL error 1: no such table: t19 on SQL
+Test Case 'ChatHistoryMediaModeTests.testRefusedEditComesBackWithItsTextAndTheReason' passed (0.982 seconds)
+Test Case 'ChatHistoryMediaModeTests.testRefusedEditDoesNotOpenUnderTheTypingHand' started at 2026-12-27 05:20:32.708
+SQL error 1: no such table: t19 on SQL
+SQL error 1: no such table: t19 on SQL
+SQL error 1: no such table: t19 on SQL
+SQL error 1: no such table: t19 on SQL
+Test Case 'ChatHistoryMediaModeTests.testRefusedEditDoesNotOpenUnderTheTypingHand' passed (1.829 seconds)
+Test Case 'ChatHistoryMediaModeTests.testRefusedEditOfAClosedChatComesBackWhenItOpens' started at 2026-12-27 05:20:34.537
+SQL error 1: no such table: t19 on SQL
+SQL error 1: no such table: t19 on SQL
+SQL error 1: no such table: t19 on SQL
+SQL error 1: no such table: t19 on SQL
+Test Case 'ChatHistoryMediaModeTests.testRefusedEditOfAClosedChatComesBackWhenItOpens' passed (1.988 seconds)
+Test Case 'ChatHistoryMediaModeTests.testRefusedEditOfADeletedMessageSaysSoAndClosesLikeAnyEditOfIt' started at 2026-12-27 05:20:36.525
+SQL error 1: no such table: t19 on SQL
+SQL error 1: no such table: t19 on SQL
+SQL error 1: no such table: t19 on SQL
+SQL error 1: no such table: t19 on SQL
+Test Case 'ChatHistoryMediaModeTests.testRefusedEditOfADeletedMessageSaysSoAndClosesLikeAnyEditOfIt' passed (1.288 seconds)
+Test Case 'ChatHistoryMediaModeTests.testRefusedEditStaysOutOfAHiddenChat' started at 2026-12-27 05:20:37.813
+SQL error 1: no such table: t19 on SQL
+SQL error 1: no such table: t19 on SQL
+SQL error 1: no such table: t19 on SQL
+SQL error 1: no such table: t19 on SQL
+Test Case 'ChatHistoryMediaModeTests.testRefusedEditStaysOutOfAHiddenChat' passed (0.92 seconds)
+Test Case 'ChatHistoryMediaModeTests.testRefusedEditWaitsForAnotherEdit' started at 2026-12-27 05:20:38.733
+SQL error 1: no such table: t19 on SQL
+SQL error 1: no such table: t19 on SQL
+SQL error 1: no such table: t19 on SQL
+SQL error 1: no such table: t19 on SQL
+Test Case 'ChatHistoryMediaModeTests.testRefusedEditWaitsForAnotherEdit' passed (1.118 seconds)
+Test Case 'ChatHistoryMediaModeTests.testRefusedEditWaitsUnderACoveringWindow' started at 2026-12-27 05:20:39.850
+SQL error 1: no such table: t19 on SQL
+SQL error 1: no such table: t19 on SQL
+SQL error 1: no such table: t19 on SQL
+SQL error 1: no such table: t19 on SQL
+Test Case 'ChatHistoryMediaModeTests.testRefusedEditWaitsUnderACoveringWindow' passed (1.001 seconds)
+Test Case 'ChatHistoryMediaModeTests.testTwoEditsRefusedInTheOtherOrderBothComeBack' started at 2026-12-27 05:20:40.851
+SQL error 1: no such table: t19 on SQL
+SQL error 1: no such table: t19 on SQL
+SQL error 1: no such table: t19 on SQL
+SQL error 1: no such table: t19 on SQL
+Test Case 'ChatHistoryMediaModeTests.testTwoEditsRefusedInTheOtherOrderBothComeBack' passed (1.228 seconds)
+Test Suite 'ChatHistoryMediaModeTests' passed at 2026-12-27 05:20:42.079
+	 Executed 14 tests, with 0 failures (0 unexpected) in 19.063 (19.063) seconds
+Test Suite 'Selected tests' passed at 2026-12-27 05:20:42.079
+	 Executed 14 tests, with 0 failures (0 unexpected) in 19.063 (19.063) seconds
+Test Suite 'Selected tests' started at 2026-12-27 05:20:42.112
+Test Suite 'Selected tests' passed at 2026-12-27 05:20:42.113
+	 Executed 0 tests, with 0 failures (0 unexpected) in 0.0 (0.0) seconds
+Test Suite 'Selected tests' started at 2026-12-27 05:20:42.132
+Test Suite 'Selected tests' passed at 2026-12-27 05:20:42.133
+	 Executed 0 tests, with 0 failures (0 unexpected) in 0.0 (0.0) seconds
