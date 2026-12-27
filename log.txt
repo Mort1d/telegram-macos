@@ -1,4 +1,2 @@
-shot 10-attached
-shot 11-typed
-shot 12-sendmenu
-exit 0 after 8 s, command 6c7f3cf4719d75b2ab8310e21170351642a84ebb
+shot 13-date
+exit 0 after 4 s, command f7743b6bb73088d188da8f94e8fac79d9ee0a144
