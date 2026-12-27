@@ -1,2 +1,2 @@
-shot 13-date
-exit 0 after 4 s, command f7743b6bb73088d188da8f94e8fac79d9ee0a144
+shot 14-scheduled
+exit 0 after 4 s, command 1b2d67662bcc67e4c985cfceb185ab088e833e1e
