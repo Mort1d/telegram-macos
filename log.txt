@@ -1,14 +1,4 @@
-4
- 04:58:23 up 31 min,  0 user,  load average: 3.13, 3.78, 2.05
-window 10485760 after 6 s
-10 s: colours 3178
-shot 01-start
-Window 10485760
-  Position: 40,30 (screen: 0)
-  Geometry: 1200x800
-    PID %CPU   RSS     ELAPSED CMD
-  14564  102 364772      00:16 ./Telegram --root /home/runner/run-one/root --sample /home/runner/run-one/sample --day --
-The system keyring can't keep the key of the databases, so /home/runner/run-one/root holds it unprotected
-2026-12-27 04:58:29.429 Telegram[14564:48a7c6c0] Loom checkout prelude: compiling in-process, the compile service failed: the Loom compiler service is unavailable
-2026-12-27 04:58:29.675 Telegram[14564:48a7c6c0] Loom checkout prelude: 1557:79: expected identifier
-exit 0 after 19 s, command c9476fb7d2bf4a39a13761026c6ec842fe7290cc
+14564 ./Telegram --root /home/runner/run-one/root --sample /home/runner/run-one/
+shot 02-list
+shot 03-a
+exit 0 after 2 s, command 2e849df6f59741c824cc9966335a2fe49885b440
