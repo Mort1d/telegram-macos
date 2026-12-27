@@ -4,10 +4,11 @@ tree 154e390518261fafcae569ad07ef5e20182aebfb
  .../Sources/ChatUI/RichTextEditorSession.swift     | 10 +---
  .../TelegramHelpers/OfflineAccountSeed.swift       |  8 +--
  4 files changed, 24 insertions(+), 79 deletions(-)
--rwxr-xr-x 1 runner runner 992159312 Dec 27 05:53 /home/runner/before/Telegram
--rwxr-xr-x 1 runner runner 992160704 Dec 27 05:55 /home/runner/work/telegram-macos/telegram-macos/packages/TelegramHost/.build/out/Products/Debug-linux-x86_64/Telegram
-Ubuntu 24.04.5 LTS
+154bf065cdc353aeee3dd40e369d90f2d79e32aa0c09d1a28c671c180373a248  /home/runner/before/Tele
+0391ef91766436da3506cebfbb71d30fc2087b63a492cd894f7edfb9a72331cf  /home/runner/after/Teleg
+after1: the list after 15 checks
+before2: the list after 29 checks
 after1 done
-before1 done
-105 s
-exit 0 after 106 s, command 93c85d5ff7e3570e4f0f779a983b684c772d62a8
+before2 done
+135 s
+exit 0 after 146 s, command 0444f393ddcdca093acca11ba7698e1ec90d312a
