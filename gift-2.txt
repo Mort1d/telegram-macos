@@ -1,0 +1,24 @@
+warning: 'chatui': dependency 'imagedecodexpc' is not used by any target
+Test Suite 'Selected tests' started at 2026-12-27 06:30:36.609
+Test Suite 'ChatHistoryMediaModeTests' started at 2026-12-27 06:30:36.610
+Test Case 'ChatHistoryMediaModeTests.testGiftRichTextsInteractionsPillHitTestingAndBubbleTail' started at 2026-12-27 06:30:36.610
+SQL error 1: no such table: t19 on SQL
+SQL error 1: no such table: t19 on SQL
+SQL error 1: no such table: t19 on SQL
+SQL error 1: no such table: t19 on SQL
+/home/runner/work/telegram-macos/telegram-macos/packages/ChatUI/Tests/ChatUITests/ChatCompactGiftCardTests.swift:287: error: ChatHistoryMediaModeTests.testGiftRichTextsInteractionsPillHitTestingAndBubbleTail : XCTAssertEqual failed: ("1") is not equal to ("0") - 
+/home/runner/work/telegram-macos/telegram-macos/packages/ChatUI/Tests/ChatUITests/ChatCompactGiftCardTests.swift:294: error: ChatHistoryMediaModeTests.testGiftRichTextsInteractionsPillHitTestingAndBubbleTail : XCTAssertEqual failed: ("2") is not equal to ("1") - 
+/home/runner/work/telegram-macos/telegram-macos/packages/ChatUI/Tests/ChatUITests/ChatCompactGiftCardTests.swift:311: error: ChatHistoryMediaModeTests.testGiftRichTextsInteractionsPillHitTestingAndBubbleTail : XCTAssertEqual failed: ("1") is not equal to ("0") - 
+Test Case 'ChatHistoryMediaModeTests.testGiftRichTextsInteractionsPillHitTestingAndBubbleTail' failed (1.322 seconds)
+Test Suite 'ChatHistoryMediaModeTests' failed at 2026-12-27 06:30:37.931
+	 Executed 1 test, with 3 failures (0 unexpected) in 1.322 (1.322) seconds
+Test Suite 'Selected tests' failed at 2026-12-27 06:30:37.931
+	 Executed 1 test, with 3 failures (0 unexpected) in 1.322 (1.322) seconds
+Test Suite 'Selected tests' started at 2026-12-27 06:30:37.955
+Test Suite 'Selected tests' passed at 2026-12-27 06:30:37.956
+	 Executed 0 tests, with 0 failures (0 unexpected) in 0.0 (0.0) seconds
+Test Suite 'Selected tests' started at 2026-12-27 06:30:37.975
+Test Suite 'Selected tests' passed at 2026-12-27 06:30:37.976
+	 Executed 0 tests, with 0 failures (0 unexpected) in 0.0 (0.0) seconds
+Note: Some test targets reported failures:
+  - ChatUITests (XCTest)

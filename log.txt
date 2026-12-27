@@ -1,34 +1,12 @@
-0b431e97d0f7701eeba7f6ca649b22c1093071b3
-pr-topic-1: exit 1, 2 s: 	 Executed 1 test, with 1 failure (0 unexpected) in 0.354 (0.354) seconds
-packages/ChatUI/Tests/ChatUITests/ChatReactionMenuAvatarTests.swift:176: error: ChatHistoryMediaModeTests.testForwardingToATopicByKeyboardUsesTheRowsThread : XCTAssertEqual failed: ("[Optional(6)]") is not equal to ("[Optional(5)]") - 
-Test Case 'ChatHistoryMediaModeTests.testForwardingToATopicByKeyboardUsesTheRowsThread' failed (0.354 seconds)
-pr-topic-2: exit 1, 2 s: 	 Executed 1 test, with 1 failure (0 unexpected) in 0.371 (0.371) seconds
-packages/ChatUI/Tests/ChatUITests/ChatReactionMenuAvatarTests.swift:176: error: ChatHistoryMediaModeTests.testForwardingToATopicByKeyboardUsesTheRowsThread : XCTAssertEqual failed: ("[Optional(6)]") is not equal to ("[Optional(5)]") - 
-Test Case 'ChatHistoryMediaModeTests.testForwardingToATopicByKeyboardUsesTheRowsThread' failed (0.371 seconds)
-pr-topic-3: exit 1, 2 s: 	 Executed 1 test, with 1 failure (0 unexpected) in 0.358 (0.358) seconds
-packages/ChatUI/Tests/ChatUITests/ChatReactionMenuAvatarTests.swift:176: error: ChatHistoryMediaModeTests.testForwardingToATopicByKeyboardUsesTheRowsThread : XCTAssertEqual failed: ("[Optional(6)]") is not equal to ("[Optional(5)]") - 
-Test Case 'ChatHistoryMediaModeTests.testForwardingToATopicByKeyboardUsesTheRowsThread' failed (0.358 seconds)
-pr-new: exit 0, 9 s: 	 Executed 2 tests, with 0 failures (0 unexpected) in 7.677 (7.677) seconds
- .../ChatUITests/ChatControllerHistoryTests.swift   | 38 ++++++++++++++++++++++
- .../ChatUI/Tests/ChatUITests/ChatTestSupport.swift |  7 ++--
- submodules/telegram-ios                            |  2 +-
- 4 files changed, 45 insertions(+), 4 deletions(-)
-build loom-sources: exit 0, 46 s
-loom-topic-1: exit 1, 2 s: 	 Executed 1 test, with 1 failure (0 unexpected) in 0.359 (0.359) seconds
-packages/ChatUI/Tests/ChatUITests/ChatReactionMenuAvatarTests.swift:176: error: ChatHistoryMediaModeTests.testForwardingToATopicByKeyboardUsesTheRowsThread : XCTAssertEqual failed: ("[Optional(6)]") is not equal to ("[Optional(5)]") - 
-Test Case 'ChatHistoryMediaModeTests.testForwardingToATopicByKeyboardUsesTheRowsThread' failed (0.359 seconds)
-loom-topic-2: exit 1, 2 s: 	 Executed 1 test, with 1 failure (0 unexpected) in 0.357 (0.357) seconds
-packages/ChatUI/Tests/ChatUITests/ChatReactionMenuAvatarTests.swift:176: error: ChatHistoryMediaModeTests.testForwardingToATopicByKeyboardUsesTheRowsThread : XCTAssertEqual failed: ("[Optional(6)]") is not equal to ("[Optional(5)]") - 
-Test Case 'ChatHistoryMediaModeTests.testForwardingToATopicByKeyboardUsesTheRowsThread' failed (0.357 seconds)
-loom-topic-3: exit 1, 2 s: 	 Executed 1 test, with 1 failure (0 unexpected) in 0.361 (0.361) seconds
-packages/ChatUI/Tests/ChatUITests/ChatReactionMenuAvatarTests.swift:176: error: ChatHistoryMediaModeTests.testForwardingToATopicByKeyboardUsesTheRowsThread : XCTAssertEqual failed: ("[Optional(6)]") is not equal to ("[Optional(5)]") - 
-Test Case 'ChatHistoryMediaModeTests.testForwardingToATopicByKeyboardUsesTheRowsThread' failed (0.361 seconds)
-loom-new: exit 1, 9 s: 	 Executed 2 tests, with 5 failures (0 unexpected) in 7.622 (7.622) seconds
-packages/ChatUI/Tests/ChatUITests/ChatControllerHistoryTests.swift:827: error: ChatHistoryMediaModeTests.testAForwardAndAnArticleKeepThePriceTheRepeatAndTheSilence : XCTAssertEqual failed: ("[Optional(10), nil]") is not equal to ("[Optional(10), Optional(10)]") - paid forward
-packages/ChatUI/Tests/ChatUITests/ChatControllerHistoryTests.swift:829: error: ChatHistoryMediaModeTests.testAForwardAndAnArticleKeepThePriceTheRepeatAndTheSilence : XCTAssertEqual failed: ("[false]") is not equal to ("[true]") - paid article
-packages/ChatUI/Tests/ChatUITests/ChatControllerHistoryTests.swift:828: error: ChatHistoryMediaModeTests.testAForwardAndAnArticleKeepThePriceTheRepeatAndTheSilence : XCTAssertEqual failed: ("[Optional(86400), nil]") is not equal to ("[Optional(86400), Optional(86400)]") - daily forward
-packages/ChatUI/Tests/ChatUITests/ChatControllerHistoryTests.swift:829: error: ChatHistoryMediaModeTests.testAForwardAndAnArticleKeepThePriceTheRepeatAndTheSilence : XCTAssertEqual failed: ("[false]") is not equal to ("[true]") - daily article
-Test Case 'ChatHistoryMediaModeTests.testAForwardAndAnArticleKeepThePriceTheRepeatAndTheSilence' failed (5.037 seconds)
-packages/ChatUI/Tests/ChatUITests/ChatControllerHistoryTests.swift:866: error: ChatHistoryMediaModeTests.testAnInlineResultClearsItsQueryAndLeavesTheForwardUntilItsMessageIsGone : XCTAssertEqual failed: ("[false]") is not equal to ("[true]") - 
-Test Case 'ChatHistoryMediaModeTests.testAnInlineResultClearsItsQueryAndLeavesTheForwardUntilItsMessageIsGone' failed (2.585 seconds)
-exit 0 after 76 s, command f180209119f6b62c2e50a0d3d4141f96b233d3c9
+the tests that are built: sources of loom c9d51eb3 without the change
+exit 1
+packages/ChatUI/Tests/ChatUITests/ChatCompactGiftCardTests.swift:287: error: ChatHistoryMediaModeTests.testGiftRichTextsInteractionsPillHitTestingAndBubbleTail : XCTAssertEqual failed: ("1") is not equal to ("0") - 
+packages/ChatUI/Tests/ChatUITests/ChatCompactGiftCardTests.swift:294: error: ChatHistoryMediaModeTests.testGiftRichTextsInteractionsPillHitTestingAndBubbleTail : XCTAssertEqual failed: ("2") is not equal to ("1") - 
+packages/ChatUI/Tests/ChatUITests/ChatCompactGiftCardTests.swift:311: error: ChatHistoryMediaModeTests.testGiftRichTextsInteractionsPillHitTestingAndBubbleTail : XCTAssertEqual failed: ("1") is not equal to ("0") - 
+Test Case 'ChatHistoryMediaModeTests.testGiftRichTextsInteractionsPillHitTestingAndBubbleTail' failed (1.326 seconds)
+exit 1
+packages/ChatUI/Tests/ChatUITests/ChatCompactGiftCardTests.swift:287: error: ChatHistoryMediaModeTests.testGiftRichTextsInteractionsPillHitTestingAndBubbleTail : XCTAssertEqual failed: ("1") is not equal to ("0") - 
+packages/ChatUI/Tests/ChatUITests/ChatCompactGiftCardTests.swift:294: error: ChatHistoryMediaModeTests.testGiftRichTextsInteractionsPillHitTestingAndBubbleTail : XCTAssertEqual failed: ("2") is not equal to ("1") - 
+packages/ChatUI/Tests/ChatUITests/ChatCompactGiftCardTests.swift:311: error: ChatHistoryMediaModeTests.testGiftRichTextsInteractionsPillHitTestingAndBubbleTail : XCTAssertEqual failed: ("1") is not equal to ("0") - 
+Test Case 'ChatHistoryMediaModeTests.testGiftRichTextsInteractionsPillHitTestingAndBubbleTail' failed (1.322 seconds)
+exit 0 after 6 s, command 0eec248c2f9d41037efaf77f9ba35475634552f6
