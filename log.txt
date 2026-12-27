@@ -1,0 +1,26 @@
+tree 154e390518261fafcae569ad07ef5e20182aebfb 2026-12-27T08:40:30+04:00
+build loom: exit 1, 82 s
+error: link command failed with exit code 1 (use -v to see invocation)
+/home/runner/work/telegram-macos/telegram-macos/packages/ChatUI/Package.swift: ChatUITests-product: /usr/bin/ld.gold: error: cannot find -lcall_engine
+/home/runner/work/telegram-macos/telegram-macos/packages/ChatUI/Package.swift: ChatUITests-product: clang: error: linker command failed with exit code 1 (use -v to see invocation)
+error: Ld /home/runner/chatui/out/Products/Debug-linux-x86_64/ChatUITests.so normal failed with a nonzero exit code. Command line:     cd /home/runner/work/telegram-macos/telegram-macos/packages/ChatUI
+    /opt/swift-6.4.4-RELEASE-ubuntu24.04/usr/bin/swiftc -target x86_64-unknown-linux-gnu -emit-library -L/home/runner/chatui/out/Intermediates.noindex/EagerLinkingTBDs/Debug-linux-x86_64 -L/home/runner/chatui/out/Products/Debug-linux-x86_64 @/home/runner/chatui/out/Intermediates.noindex/ChatUI.build/Debug-linux-x86_64/ChatUITests-p.build/Objects-normal/x86_64/ChatUITests.LinkFileList -Xlinker -soname -Xlinker ChatUITests.so -Xlinker -rpath -Xlinker \$ORIGIN -Xlinker -rpath -Xlinker /home/runner/chatui/out/Products/Debug-linux-x86_64/PackageFrameworks -Xlinker -rpath -Xlinker \$ORIGIN/Frameworks -Xlinker -rpath -Xlinker \$ORIGIN/../Frameworks -Xlinker --gc-sections -Xclang-linker -rdynamic -L/opt/swift-6.4.4-RELEASE-ubuntu24.04/usr/lib/swift/linux -L/usr/lib/swift @/home/runner/chatui/out/Intermediates.noindex/ChatUI.build/Debug-linux-x86_64/ChatUITests-p.build/Objects-normal/x86_64/ChatUITests-swiftbuild.autolink -lstdc++ -lstdc++ -l_FoundationICU -lclient_native -L/home/runner/engine/native/target/release -lasound -lz -lcall_engine -lz -l_FoundationICU -o /home/runner/chatui/out/Products/Debug-linux-x86_64/ChatUITests.so
+[149 / 157] ChatUITests-product
+error: Build failed
+build fix: exit 1, 38 s
+error: link command failed with exit code 1 (use -v to see invocation)
+/home/runner/work/telegram-macos/telegram-macos/packages/ChatUI/Package.swift: ChatUITests-product: /usr/bin/ld.gold: error: cannot find -lcall_engine
+/home/runner/work/telegram-macos/telegram-macos/packages/ChatUI/Package.swift: ChatUITests-product: clang: error: linker command failed with exit code 1 (use -v to see invocation)
+error: Ld /home/runner/chatui/out/Products/Debug-linux-x86_64/ChatUITests.so normal failed with a nonzero exit code. Command line:     cd /home/runner/work/telegram-macos/telegram-macos/packages/ChatUI
+    /opt/swift-6.4.4-RELEASE-ubuntu24.04/usr/bin/swiftc -target x86_64-unknown-linux-gnu -emit-library -L/home/runner/chatui/out/Intermediates.noindex/EagerLinkingTBDs/Debug-linux-x86_64 -L/home/runner/chatui/out/Products/Debug-linux-x86_64 @/home/runner/chatui/out/Intermediates.noindex/ChatUI.build/Debug-linux-x86_64/ChatUITests-p.build/Objects-normal/x86_64/ChatUITests.LinkFileList -Xlinker -soname -Xlinker ChatUITests.so -Xlinker -rpath -Xlinker \$ORIGIN -Xlinker -rpath -Xlinker /home/runner/chatui/out/Products/Debug-linux-x86_64/PackageFrameworks -Xlinker -rpath -Xlinker \$ORIGIN/Frameworks -Xlinker -rpath -Xlinker \$ORIGIN/../Frameworks -Xlinker --gc-sections -Xclang-linker -rdynamic -L/opt/swift-6.4.4-RELEASE-ubuntu24.04/usr/lib/swift/linux -L/usr/lib/swift @/home/runner/chatui/out/Intermediates.noindex/ChatUI.build/Debug-linux-x86_64/ChatUITests-p.build/Objects-normal/x86_64/ChatUITests-swiftbuild.autolink -lstdc++ -lstdc++ -l_FoundationICU -lclient_native -L/home/runner/engine/native/target/release -lasound -lz -lcall_engine -lz -l_FoundationICU -o /home/runner/chatui/out/Products/Debug-linux-x86_64/ChatUITests.so
+warning: no rule to process file '/home/runner/work/telegram-macos/telegram-macos/packages/ChatUI/Sources/ChatUI/BlackHoleShaders.metal' of type 'sourcecode.metal' for architecture 'x86_64'
+error: Build failed
+ .../ChatHistoryModel/SenderController.swift        | 60 ++++------------------
+ packages/ChatUI/Package.swift                      |  2 +-
+ .../ChatUI/ChatController+SendingActions.swift     | 25 +++------
+ .../Sources/ChatUI/RichTextEditorSession.swift     | 10 +---
+ .../ChatUITests/ChatControllerHistoryTests.swift   | 35 +++++++++++++
+ .../ChatUI/Tests/ChatUITests/ChatTestSupport.swift |  7 ++-
+ submodules/telegram-ios                            |  2 +-
+ 7 files changed, 62 insertions(+), 79 deletions(-)
+exit 0 after 120 s, command c56805b08379b743154fd3a5c4584a18b0c9eb33
