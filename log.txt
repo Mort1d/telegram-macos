@@ -1,16 +1,6 @@
-build fix: exit 0, 56 s
-only-the-edits: exit 0, 18 s: 	 Executed 13 tests, with 0 failures (0 unexpected) in 16.592 (16.592) seconds
-new-test-then-edits: exit 1, 65 s: 	 Executed 14 tests, with 20 failures (0 unexpected) in 63.52 (63.52) seconds
-Test Case 'ChatHistoryMediaModeTests.testChatClosedWhileAMessageIsBeingSentKeepsTheEdit' failed (12.118 seconds)
-Test Case 'ChatHistoryMediaModeTests.testEditingTheMessageAgainShowsTheRefusedText' failed (1.144 seconds)
-Test Case 'ChatHistoryMediaModeTests.testRefusalWhileAMessageIsBeingSentKeepsTheEdit' failed (1.642 seconds)
-Test Case 'ChatHistoryMediaModeTests.testRefusedCaptionComesBackWithTheReplacedPhoto' failed (1.0 seconds)
-Test Case 'ChatHistoryMediaModeTests.testRefusedEditComesBackWithItsTextAndTheReason' failed (0.991 seconds)
-Test Case 'ChatHistoryMediaModeTests.testRefusedEditDoesNotOpenUnderTheTypingHand' failed (1.902 seconds)
-Test Case 'ChatHistoryMediaModeTests.testRefusedEditOfAClosedChatComesBackWhenItOpens' failed (5.062 seconds)
-Test Case 'ChatHistoryMediaModeTests.testRefusedEditStaysOutOfAHiddenChat' failed (0.983 seconds)
-Test Case 'ChatHistoryMediaModeTests.testRefusedEditWaitsForAnotherEdit' failed (11.134 seconds)
-Test Case 'ChatHistoryMediaModeTests.testRefusedEditWaitsUnderACoveringWindow' failed (11.002 seconds)
-Test Case 'ChatHistoryMediaModeTests.testTwoEditsRefusedInTheOtherOrderBothComeBack' failed (11.234 seconds)
-bot-result-then-edits: exit 0, 21 s: 	 Executed 14 tests, with 0 failures (0 unexpected) in 19.063 (19.063) seconds
-exit 0 after 160 s, command dc591d8243eb6bac20f9d9f8c0c7148ebc3af02f
+build fix: exit 0, 39 s
+new-test-then-edits: exit 0, 22 s: 	 Executed 14 tests, with 0 failures (0 unexpected) in 21.152 (21.152) seconds
+all-with-the-fix: exit 1, 447 s
+passed 606, failed 1
+Test Case 'ChatHistoryMediaModeTests.testGiftRichTextsInteractionsPillHitTestingAndBubbleTail' failed
+exit 0 after 508 s, command c4ab7188e6cad9c065a5556ff6364ea17d52eb6c
