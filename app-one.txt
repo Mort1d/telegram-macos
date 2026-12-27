@@ -1,0 +1,3 @@
+The system keyring can't keep the key of the databases, so /home/runner/run-one/root holds it unprotected
+2026-12-27 04:58:29.429 Telegram[14564:48a7c6c0] Loom checkout prelude: compiling in-process, the compile service failed: the Loom compiler service is unavailable
+2026-12-27 04:58:29.675 Telegram[14564:48a7c6c0] Loom checkout prelude: 1557:79: expected identifier
