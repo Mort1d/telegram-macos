@@ -1,0 +1,25 @@
+warning: 'chatui': dependency 'imagedecodexpc' is not used by any target
+Test Suite 'Selected tests' started at 2026-12-27 05:47:49.552
+Test Suite 'ChatHistoryMediaModeTests' started at 2026-12-27 05:47:49.553
+Test Case 'ChatHistoryMediaModeTests.testLabEditor' started at 2026-12-27 05:47:49.553
+SQL error 1: no such table: t19 on SQL
+SQL error 1: no such table: t19 on SQL
+SQL error 1: no such table: t19 on SQL
+SQL error 1: no such table: t19 on SQL
+REQUEST editor heading: mode needsPremium, nothing sent
+SQL error 1: no such table: t19 on SQL
+SQL error 1: no such table: t19 on SQL
+SQL error 1: no such table: t19 on SQL
+SQL error 1: no such table: t19 on SQL
+REQUEST editor plain: mode direct muted false text "only text" attributes ["OutgoingMessageInfoAttribute"]
+Test Case 'ChatHistoryMediaModeTests.testLabEditor' passed (7.601 seconds)
+Test Suite 'ChatHistoryMediaModeTests' passed at 2026-12-27 05:47:57.154
+	 Executed 1 test, with 0 failures (0 unexpected) in 7.601 (7.601) seconds
+Test Suite 'Selected tests' passed at 2026-12-27 05:47:57.154
+	 Executed 1 test, with 0 failures (0 unexpected) in 7.601 (7.601) seconds
+Test Suite 'Selected tests' started at 2026-12-27 05:47:57.183
+Test Suite 'Selected tests' passed at 2026-12-27 05:47:57.184
+	 Executed 0 tests, with 0 failures (0 unexpected) in 0.0 (0.0) seconds
+Test Suite 'Selected tests' started at 2026-12-27 05:47:57.204
+Test Suite 'Selected tests' passed at 2026-12-27 05:47:57.205
+	 Executed 0 tests, with 0 failures (0 unexpected) in 0.0 (0.0) seconds

@@ -1,6 +1,11 @@
-build fix: exit 0, 39 s
-new-test-then-edits: exit 0, 22 s: 	 Executed 14 tests, with 0 failures (0 unexpected) in 21.152 (21.152) seconds
-all-with-the-fix: exit 1, 447 s
-passed 606, failed 1
-Test Case 'ChatHistoryMediaModeTests.testGiftRichTextsInteractionsPillHitTestingAndBubbleTail' failed
-exit 0 after 508 s, command c4ab7188e6cad9c065a5556ff6364ea17d52eb6c
+build loom: exit 0, 61 s
+editor-on-loom: exit 0, 9 s
+REQUEST editor heading: mode needsPremium, nothing sent
+REQUEST editor plain: mode direct muted false text "only text" attributes ["OutgoingMessageInfoAttribute"]
+Test Case 'ChatHistoryMediaModeTests.testLabEditor' passed (7.601 seconds)
+build fix: exit 0, 48 s
+editor-with-the-fix: exit 0, 9 s
+REQUEST editor heading: mode needsPremium, nothing sent
+REQUEST editor plain: mode direct muted true text "only text" attributes ["OutgoingMessageInfoAttribute", "NotificationInfoMessageAttribute"]
+Test Case 'ChatHistoryMediaModeTests.testLabEditor' passed (7.616 seconds)
+exit 0 after 128 s, command a7d259581ae46d1288b98d6a5441fbebaa8c808e
