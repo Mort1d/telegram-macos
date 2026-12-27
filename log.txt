@@ -1,14 +1,10 @@
-/home/runner/work/telegram-macos/telegram-macos/packages/TelegramHost/.build/out/Products/Debug-linux-x86_64
-3.5G	/home/runner/work/telegram-macos/telegram-macos/packages/TelegramHost/.build/out/Products/Debug-linux-x86_64
-/dev/root       145G   59G   86G  41% /
-cp: warning: behavior of -n is non-portable and may change in future; use --update=none instead
-cp: warning: behavior of -n is non-portable and may change in future; use --update=none instead
-cp: warning: behavior of -n is non-portable and may change in future; use --update=none instead
-cp: warning: behavior of -n is non-portable and may change in future; use --update=none instead
-2.0G	/home/runner/before
- 3 files changed, 20 insertions(+), 75 deletions(-)
-window 10485760 after 9 s
-shot 01-list
-The system keyring can't keep the key of the databases, so /home/runner/run-before/root holds it unprotected
-2026-12-27 05:53:45.828 Telegram[75148:ada796c0] Loom checkout prelude: 1557:79: expected identifier
-exit 0 after 28 s, command 634c9b8459d7bd53b9be342f15a2aa016e3f9b13
+shot 02-list
+shot 03-menu
+shot 04-forward
+build is running
+deprecated: use kind instead [#DeprecatedDeclaration]
+101 |         package.dependencies.append(.package(name: "TelegramEngine", path: engine))
+102 |         for target in package.targets {
+
+[#DeprecatedDeclaration]: <https://docs.swift.org/compiler/documentation/diagnostics/deprecated-declaration>
+exit 0 after 10 s, command e63d16878552da3197a9f17af8c9cd163faf249b
