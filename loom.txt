@@ -1,3 +1,61 @@
 warning: 'chatui': dependency 'imagedecodexpc' is not used by any target
-error: terminated(127): /home/runner/chatui/out/Products/Debug-linux-x86_64/ChatUITests-test-runner --dump-tests-json output:
-    /home/runner/chatui/out/Products/Debug-linux-x86_64/ChatUITests-test-runner: error while loading shared libraries: libcall_engine.so: cannot open shared object file: No such file or directory
+Test Suite 'Selected tests' started at 2026-12-27 04:53:04.985
+Test Suite 'ChatHistoryMediaModeTests' started at 2026-12-27 04:53:04.988
+Test Case 'ChatHistoryMediaModeTests.testAForwardAndAnArticleKeepThePriceTheRepeatAndTheSilence' started at 2026-12-27 04:53:04.988
+SQL error 1: no such table: t19 on SQL
+SQL error 1: no such table: t19 on SQL
+SQL error 1: no such table: t19 on SQL
+SQL error 1: no such table: t19 on SQL
+/home/runner/work/telegram-macos/telegram-macos/packages/ChatUI/Tests/ChatUITests/ChatControllerHistoryTests.swift:827: error: ChatHistoryMediaModeTests.testAForwardAndAnArticleKeepThePriceTheRepeatAndTheSilence : XCTAssertEqual failed: ("[Optional(10), nil]") is not equal to ("[Optional(10), Optional(10)]") - paid forward
+SQL error 1: no such table: t19 on SQL
+SQL error 1: no such table: t19 on SQL
+SQL error 1: no such table: t19 on SQL
+SQL error 1: no such table: t19 on SQL
+SQL error 1: no such table: t19 on SQL
+SQL error 1: no such table: t19 on SQL
+SQL error 1: no such table: t19 on SQL
+SQL error 1: no such table: t19 on SQL
+/home/runner/work/telegram-macos/telegram-macos/packages/ChatUI/Tests/ChatUITests/ChatControllerHistoryTests.swift:828: error: ChatHistoryMediaModeTests.testAForwardAndAnArticleKeepThePriceTheRepeatAndTheSilence : XCTAssertEqual failed: ("[Optional(86400), nil]") is not equal to ("[Optional(86400), Optional(86400)]") - daily forward
+SQL error 1: no such table: t19 on SQL
+SQL error 1: no such table: t19 on SQL
+SQL error 1: no such table: t19 on SQL
+SQL error 1: no such table: t19 on SQL
+Test Case 'ChatHistoryMediaModeTests.testAForwardAndAnArticleKeepThePriceTheRepeatAndTheSilence' failed (3.749 seconds)
+Test Case 'ChatHistoryMediaModeTests.testAnInlineResultClearsItsQueryAndLeavesTheForwardUntilItsMessageIsGone' started at 2026-12-27 04:53:08.737
+SQL error 1: no such table: t19 on SQL
+SQL error 1: no such table: t19 on SQL
+SQL error 1: no such table: t19 on SQL
+SQL error 1: no such table: t19 on SQL
+/home/runner/work/telegram-macos/telegram-macos/packages/ChatUI/Tests/ChatUITests/ChatControllerHistoryTests.swift:863: error: ChatHistoryMediaModeTests.testAnInlineResultClearsItsQueryAndLeavesTheForwardUntilItsMessageIsGone : XCTAssertEqual failed: ("[false]") is not equal to ("[true]") - 
+Test Case 'ChatHistoryMediaModeTests.testAnInlineResultClearsItsQueryAndLeavesTheForwardUntilItsMessageIsGone' failed (2.62 seconds)
+Test Case 'ChatHistoryMediaModeTests.testLabRequests' started at 2026-12-27 04:53:11.358
+SQL error 1: no such table: t19 on SQL
+SQL error 1: no such table: t19 on SQL
+SQL error 1: no such table: t19 on SQL
+SQL error 1: no such table: t19 on SQL
+REQUEST paid forward: messages.sendMessage(flags: 2097288, peer: InputPeer.inputPeerUser(userId: 20, accessHash: | flags 2097288 silent 0 date 0 stars 1 repeat 0
+REQUEST paid forward: messages.forwardMessages(flags: 0, fromPeer: InputPeer.inputPeerUser(userId: 20, accessHas | flags 0 silent 0 date 0 stars 0 repeat 0
+SQL error 1: no such table: t19 on SQL
+SQL error 1: no such table: t19 on SQL
+SQL error 1: no such table: t19 on SQL
+SQL error 1: no such table: t19 on SQL
+REQUEST daily forward: messages.sendMessage(flags: 16778376, peer: InputPeer.inputPeerUser(userId: 20, accessHash | flags 16778376 silent 0 date 1 stars 0 repeat 1
+REQUEST daily forward: messages.forwardMessages(flags: 1024, fromPeer: InputPeer.inputPeerUser(userId: 20, access | flags 1024 silent 0 date 1 stars 0 repeat 0
+SQL error 1: no such table: t19 on SQL
+SQL error 1: no such table: t19 on SQL
+SQL error 1: no such table: t19 on SQL
+SQL error 1: no such table: t19 on SQL
+REQUEST silent article: messages.sendMessage(flags: 168, peer: InputPeer.inputPeerUser(userId: 20, accessHash: 5), | flags 168 silent 1 date 0 stars 0 repeat 0
+Test Case 'ChatHistoryMediaModeTests.testLabRequests' passed (2.476 seconds)
+Test Suite 'ChatHistoryMediaModeTests' failed at 2026-12-27 04:53:13.834
+	 Executed 3 tests, with 3 failures (0 unexpected) in 8.846 (8.846) seconds
+Test Suite 'Selected tests' failed at 2026-12-27 04:53:13.834
+	 Executed 3 tests, with 3 failures (0 unexpected) in 8.846 (8.846) seconds
+Test Suite 'Selected tests' started at 2026-12-27 04:53:13.866
+Test Suite 'Selected tests' passed at 2026-12-27 04:53:13.867
+	 Executed 0 tests, with 0 failures (0 unexpected) in 0.0 (0.0) seconds
+Test Suite 'Selected tests' started at 2026-12-27 04:53:13.888
+Test Suite 'Selected tests' passed at 2026-12-27 04:53:13.889
+	 Executed 0 tests, with 0 failures (0 unexpected) in 0.0 (0.0) seconds
+Note: Some test targets reported failures:
+  - ChatUITests (XCTest)
