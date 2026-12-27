@@ -1,3 +1,2 @@
-shot 05-attached
-shot 06-confirm
-exit 0 after 9 s, command 9128274c4a2140eb83a5479d9afb3efee5ea5585
+shot 07-paid-sent
+exit 0 after 5 s, command 246f65a30fb968ede6cf588418e3a9f43d39b6b6
