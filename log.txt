@@ -1,33 +1,32 @@
-tree 154e390518261fafcae569ad07ef5e20182aebfb 2026-12-27T08:40:30+04:00
-Ubuntu 24.04.5 LTS, Swift version 6.4.4 (swift-6.4.4-RELEASE)
-build loom: exit 0, 38 s
-loom: exit 1, 11 s
-packages/ChatUI/Tests/ChatUITests/ChatControllerHistoryTests.swift:827: error: ChatHistoryMediaModeTests.testAForwardAndAnArticleKeepThePriceTheRepeatAndTheSilence : XCTAssertEqual failed: ("[Optional(10), nil]") is not equal to ("[Optional(10), Optional(10)]") - paid forward
-packages/ChatUI/Tests/ChatUITests/ChatControllerHistoryTests.swift:829: error: ChatHistoryMediaModeTests.testAForwardAndAnArticleKeepThePriceTheRepeatAndTheSilence : XCTAssertEqual failed: ("[false]") is not equal to ("[true]") - paid article
-packages/ChatUI/Tests/ChatUITests/ChatControllerHistoryTests.swift:828: error: ChatHistoryMediaModeTests.testAForwardAndAnArticleKeepThePriceTheRepeatAndTheSilence : XCTAssertEqual failed: ("[Optional(86400), nil]") is not equal to ("[Optional(86400), Optional(86400)]") - daily forward
-packages/ChatUI/Tests/ChatUITests/ChatControllerHistoryTests.swift:829: error: ChatHistoryMediaModeTests.testAForwardAndAnArticleKeepThePriceTheRepeatAndTheSilence : XCTAssertEqual failed: ("[false]") is not equal to ("[true]") - daily article
-Test Case 'ChatHistoryMediaModeTests.testAForwardAndAnArticleKeepThePriceTheRepeatAndTheSilence' failed (3.818 seconds)
-packages/ChatUI/Tests/ChatUITests/ChatControllerHistoryTests.swift:863: error: ChatHistoryMediaModeTests.testAnInlineResultClearsItsQueryAndLeavesTheForwardUntilItsMessageIsGone : XCTAssertEqual failed: ("[false]") is not equal to ("[true]") - 
-Test Case 'ChatHistoryMediaModeTests.testAnInlineResultClearsItsQueryAndLeavesTheForwardUntilItsMessageIsGone' failed (2.572 seconds)
-REQUEST paid forward: messages.sendMessage(flags: 2097288, peer: InputPeer.inputPeerUser(userId: 20, accessHash: | flags 2097288 silent 0 date 0 stars 1 repeat 0
-REQUEST paid forward: messages.forwardMessages(flags: 0, fromPeer: InputPeer.inputPeerUser(userId: 20, accessHas | flags 0 silent 0 date 0 stars 0 repeat 0
-REQUEST daily forward: messages.sendMessage(flags: 16778376, peer: InputPeer.inputPeerUser(userId: 20, accessHash | flags 16778376 silent 0 date 1 stars 0 repeat 1
-REQUEST daily forward: messages.forwardMessages(flags: 1024, fromPeer: InputPeer.inputPeerUser(userId: 20, access | flags 1024 silent 0 date 1 stars 0 repeat 0
-REQUEST silent article: messages.sendMessage(flags: 8388736, peer: InputPeer.inputPeerUser(userId: 20, accessHash: | flags 8388736 silent 0 date 0 stars 0 repeat 0
-Test Case 'ChatHistoryMediaModeTests.testLabRequests' passed (2.491 seconds)
-	 Executed 3 tests, with 5 failures (0 unexpected) in 8.88 (8.88) seconds
-	 Executed 3 tests, with 5 failures (0 unexpected) in 8.88 (8.88) seconds
-build fix: exit 0, 46 s
-fix: exit 0, 10 s
-Test Case 'ChatHistoryMediaModeTests.testAForwardAndAnArticleKeepThePriceTheRepeatAndTheSilence' passed (3.828 seconds)
-Test Case 'ChatHistoryMediaModeTests.testAnInlineResultClearsItsQueryAndLeavesTheForwardUntilItsMessageIsGone' passed (2.58 seconds)
-REQUEST paid forward: messages.sendMessage(flags: 2097288, peer: InputPeer.inputPeerUser(userId: 20, accessHash: | flags 2097288 silent 0 date 0 stars 1 repeat 0
-REQUEST paid forward: messages.forwardMessages(flags: 2097152, fromPeer: InputPeer.inputPeerUser(userId: 20, acc | flags 2097152 silent 0 date 0 stars 1 repeat 0
-REQUEST daily forward: messages.sendMessage(flags: 16778376, peer: InputPeer.inputPeerUser(userId: 20, accessHash | flags 16778376 silent 0 date 1 stars 0 repeat 1
-REQUEST daily forward: messages.forwardMessages(flags: 16778240, fromPeer: InputPeer.inputPeerUser(userId: 20, ac | flags 16778240 silent 0 date 1 stars 0 repeat 1
-REQUEST silent article: messages.sendMessage(flags: 8388768, peer: InputPeer.inputPeerUser(userId: 20, accessHash: | flags 8388768 silent 1 date 0 stars 0 repeat 0
-Test Case 'ChatHistoryMediaModeTests.testLabRequests' passed (2.496 seconds)
-	 Executed 3 tests, with 0 failures (0 unexpected) in 8.904 (8.904) seconds
-	 Executed 3 tests, with 0 failures (0 unexpected) in 8.904 (8.904) seconds
- 6 files changed, 61 insertions(+), 78 deletions(-)
-exit 0 after 105 s, command b84b1a4830a6d10830529b12c3606a5336cce368
+build fix: exit 0, 62 s
+all-with-the-fix: exit 1, 507 s
+595
+12
+	 Executed 7 tests, with 0 failures (0 unexpected) in 0.405 (0.405) seconds
+✔ Test run with 0 tests in 0 suites passed after 0.001 seconds.
+Note: Some test targets reported failures:
+  - ChatUITests (XCTest)
+build loom: exit 0, 62 s
+all-on-loom: exit 1, 442 s
+605
+1
+	 Executed 7 tests, with 0 failures (0 unexpected) in 0.204 (0.204) seconds
+✔ Test run with 0 tests in 0 suites passed after 0.001 seconds.
+Note: Some test targets reported failures:
+  - ChatUITests (XCTest)
+failed with the fix:
+Test Case 'ChatHistoryMediaModeTests.testChatClosedWhileAMessageIsBeingSentKeepsTheEdit' failed
+Test Case 'ChatHistoryMediaModeTests.testEditingTheMessageAgainShowsTheRefusedText' failed
+Test Case 'ChatHistoryMediaModeTests.testGiftRichTextsInteractionsPillHitTestingAndBubbleTail' failed
+Test Case 'ChatHistoryMediaModeTests.testRefusalWhileAMessageIsBeingSentKeepsTheEdit' failed
+Test Case 'ChatHistoryMediaModeTests.testRefusedCaptionComesBackWithTheReplacedPhoto' failed
+Test Case 'ChatHistoryMediaModeTests.testRefusedEditComesBackWithItsTextAndTheReason' failed
+Test Case 'ChatHistoryMediaModeTests.testRefusedEditDoesNotOpenUnderTheTypingHand' failed
+Test Case 'ChatHistoryMediaModeTests.testRefusedEditOfAClosedChatComesBackWhenItOpens' failed
+Test Case 'ChatHistoryMediaModeTests.testRefusedEditStaysOutOfAHiddenChat' failed
+Test Case 'ChatHistoryMediaModeTests.testRefusedEditWaitsForAnotherEdit' failed
+Test Case 'ChatHistoryMediaModeTests.testRefusedEditWaitsUnderACoveringWindow' failed
+Test Case 'ChatHistoryMediaModeTests.testTwoEditsRefusedInTheOtherOrderBothComeBack' failed
+failed on loom:
+Test Case 'ChatHistoryMediaModeTests.testGiftRichTextsInteractionsPillHitTestingAndBubbleTail' failed
+exit 0 after 1073 s, command bc2a6660e3f3aabbfa1c14b55dbe07006f40ebf7
