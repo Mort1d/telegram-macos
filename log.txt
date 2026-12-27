@@ -1,11 +1,19 @@
-build loom: exit 0, 61 s
-editor-on-loom: exit 0, 9 s
-REQUEST editor heading: mode needsPremium, nothing sent
-REQUEST editor plain: mode direct muted false text "only text" attributes ["OutgoingMessageInfoAttribute"]
-Test Case 'ChatHistoryMediaModeTests.testLabEditor' passed (7.601 seconds)
-build fix: exit 0, 48 s
-editor-with-the-fix: exit 0, 9 s
-REQUEST editor heading: mode needsPremium, nothing sent
-REQUEST editor plain: mode direct muted true text "only text" attributes ["OutgoingMessageInfoAttribute", "NotificationInfoMessageAttribute"]
-Test Case 'ChatHistoryMediaModeTests.testLabEditor' passed (7.616 seconds)
-exit 0 after 128 s, command a7d259581ae46d1288b98d6a5441fbebaa8c808e
+0b431e97d0f7701eeba7f6ca649b22c1093071b3 A forward keeps its price and its repeat, and a silent channel stays silent (#3882)
+c9d51eb33f1ae954e1a278824c0721c7234d69b8 Update the leaderboard
+From https://github.com/TelegramMessenger/Loom
+ + 747c542...d676435 main       -> origin/main  (forced update)
+From https://github.com/TelegramMessenger/Loom
+ * branch            8b1e4142494e75168c4ed4ce01cc195707738e2b -> FETCH_HEAD
+Submodule path 'packages/Loom': checked out '8b1e4142494e75168c4ed4ce01cc195707738e2b'
+ 8b1e4142494e75168c4ed4ce01cc195707738e2b packages/Loom (8b1e414)
+engine staged again: 0
+    Finished `release` profile [optimized] target(s) in 11.21s
+build ChatUI: exit 0, 347 s
+ChatUI: exit 1, 452 s
+ChatUI: passed 608, failed 2
+Test Case 'ChatHistoryMediaModeTests.testForwardingToATopicByKeyboardUsesTheRowsThread' failed
+Test Case 'ChatHistoryMediaModeTests.testGiftRichTextsInteractionsPillHitTestingAndBubbleTail' failed
+build ChatHistoryModel: exit 0, 471 s
+ChatHistoryModel: exit 0, 3 s
+ChatHistoryModel: passed 89, failed 0
+exit 0 after 1292 s, command 0c1acbfae2c3889881a71ff3eb58921b02d85a0e
