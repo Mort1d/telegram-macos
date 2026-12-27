@@ -342,10 +342,3 @@ index 7a2e39ba..f6b5e2fc 100644
  }
  
  extension ChatHistoryMediaModeTests {
-diff --git a/submodules/telegram-ios b/submodules/telegram-ios
-index 32c67f04..d97259c9 160000
---- a/submodules/telegram-ios
-+++ b/submodules/telegram-ios
-@@ -1 +1 @@
--Subproject commit 32c67f0439d687ab81fb288ec40ca7df5f9d5e8b
-+Subproject commit d97259c9d03100d284a1a1fe1da3428795872cfc
