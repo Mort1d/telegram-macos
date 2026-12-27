@@ -1,52 +1,12 @@
- M submodules/telegram-ios
-?? build.log
-?? stage.log
-tree 154e390518261fafcae569ad07ef5e20182aebfb 2026-12-27T08:40:30+04:00
-build loom: exit 0, 56 s
-loom: exit 1, 10 s
-/home/runner/work/telegram-macos/telegram-macos/packages/ChatUI/Tests/ChatUITests/ChatControllerHistoryTests.swift:827: error: ChatHistoryMediaModeTests.testAForwardAndAnArticleKeepThePriceTheRepeatAndTheSilence : XCTAssertEqual failed: ("[Optional(10), nil]") is not equal to ("[Optional(10), Optional(10)]") - paid forward
-/home/runner/work/telegram-macos/telegram-macos/packages/ChatUI/Tests/ChatUITests/ChatControllerHistoryTests.swift:828: error: ChatHistoryMediaModeTests.testAForwardAndAnArticleKeepThePriceTheRepeatAndTheSilence : XCTAssertEqual failed: ("[Optional(86400), nil]") is not equal to ("[Optional(86400), Optional(86400)]") - daily forward
-Test Case 'ChatHistoryMediaModeTests.testAForwardAndAnArticleKeepThePriceTheRepeatAndTheSilence' failed (3.749 seconds)
-/home/runner/work/telegram-macos/telegram-macos/packages/ChatUI/Tests/ChatUITests/ChatControllerHistoryTests.swift:863: error: ChatHistoryMediaModeTests.testAnInlineResultClearsItsQueryAndLeavesTheForwardUntilItsMessageIsGone : XCTAssertEqual failed: ("[false]") is not equal to ("[true]") - 
-Test Case 'ChatHistoryMediaModeTests.testAnInlineResultClearsItsQueryAndLeavesTheForwardUntilItsMessageIsGone' failed (2.62 seconds)
-REQUEST paid forward: messages.sendMessage(flags: 2097288, peer: InputPeer.inputPeerUser(userId: 20, accessHash: | flags 2097288 silent 0 date 0 stars 1 repeat 0
-REQUEST paid forward: messages.forwardMessages(flags: 0, fromPeer: InputPeer.inputPeerUser(userId: 20, accessHas | flags 0 silent 0 date 0 stars 0 repeat 0
-REQUEST daily forward: messages.sendMessage(flags: 16778376, peer: InputPeer.inputPeerUser(userId: 20, accessHash | flags 16778376 silent 0 date 1 stars 0 repeat 1
-REQUEST daily forward: messages.forwardMessages(flags: 1024, fromPeer: InputPeer.inputPeerUser(userId: 20, access | flags 1024 silent 0 date 1 stars 0 repeat 0
-REQUEST silent article: messages.sendMessage(flags: 168, peer: InputPeer.inputPeerUser(userId: 20, accessHash: 5), | flags 168 silent 1 date 0 stars 0 repeat 0
-Test Case 'ChatHistoryMediaModeTests.testLabRequests' passed (2.476 seconds)
-Test Suite 'ChatHistoryMediaModeTests' failed at 2026-12-27 04:53:13.834
-	 Executed 3 tests, with 3 failures (0 unexpected) in 8.846 (8.846) seconds
-Test Suite 'Selected tests' failed at 2026-12-27 04:53:13.834
-	 Executed 3 tests, with 3 failures (0 unexpected) in 8.846 (8.846) seconds
-Test Suite 'Selected tests' passed at 2026-12-27 04:53:13.867
-	 Executed 0 tests, with 0 failures (0 unexpected) in 0.0 (0.0) seconds
-Test Suite 'Selected tests' passed at 2026-12-27 04:53:13.889
-	 Executed 0 tests, with 0 failures (0 unexpected) in 0.0 (0.0) seconds
-build fix: exit 0, 42 s
-fix: exit 0, 11 s
-Test Case 'ChatHistoryMediaModeTests.testAForwardAndAnArticleKeepThePriceTheRepeatAndTheSilence' passed (3.731 seconds)
-Test Case 'ChatHistoryMediaModeTests.testAnInlineResultClearsItsQueryAndLeavesTheForwardUntilItsMessageIsGone' passed (2.609 seconds)
-REQUEST paid forward: messages.sendMessage(flags: 2097288, peer: InputPeer.inputPeerUser(userId: 20, accessHash: | flags 2097288 silent 0 date 0 stars 1 repeat 0
-REQUEST paid forward: messages.forwardMessages(flags: 2097152, fromPeer: InputPeer.inputPeerUser(userId: 20, acc | flags 2097152 silent 0 date 0 stars 1 repeat 0
-REQUEST daily forward: messages.sendMessage(flags: 16778376, peer: InputPeer.inputPeerUser(userId: 20, accessHash | flags 16778376 silent 0 date 1 stars 0 repeat 1
-REQUEST daily forward: messages.forwardMessages(flags: 16778240, fromPeer: InputPeer.inputPeerUser(userId: 20, ac | flags 16778240 silent 0 date 1 stars 0 repeat 1
-REQUEST silent article: messages.sendMessage(flags: 168, peer: InputPeer.inputPeerUser(userId: 20, accessHash: 5), | flags 168 silent 1 date 0 stars 0 repeat 0
-Test Case 'ChatHistoryMediaModeTests.testLabRequests' passed (2.453 seconds)
-Test Suite 'ChatHistoryMediaModeTests' passed at 2026-12-27 04:54:06.979
-	 Executed 3 tests, with 0 failures (0 unexpected) in 8.793 (8.793) seconds
-Test Suite 'Selected tests' passed at 2026-12-27 04:54:06.979
-	 Executed 3 tests, with 0 failures (0 unexpected) in 8.793 (8.793) seconds
-Test Suite 'Selected tests' passed at 2026-12-27 04:54:07.012
-	 Executed 0 tests, with 0 failures (0 unexpected) in 0.0 (0.0) seconds
-Test Suite 'Selected tests' passed at 2026-12-27 04:54:07.033
-	 Executed 0 tests, with 0 failures (0 unexpected) in 0.0 (0.0) seconds
- .../ChatHistoryModel/SenderController.swift        | 60 ++++------------------
- packages/ChatUI/Package.swift                      |  2 +-
- .../ChatUI/ChatController+SendingActions.swift     | 25 +++------
- .../Sources/ChatUI/RichTextEditorSession.swift     | 10 +---
- .../ChatUITests/ChatControllerHistoryTests.swift   | 35 +++++++++++++
- .../ChatUI/Tests/ChatUITests/ChatTestSupport.swift |  7 ++-
- submodules/telegram-ios                            |  2 +-
- 7 files changed, 62 insertions(+), 79 deletions(-)
-exit 0 after 121 s, command a01df9fbb4e64c755da7ea4bf3fb24f2dcf201c2
+build loom: exit 0, 64 s
+loom: exit 0, 5 s
+REQUEST header: draft true after flush false muted true text "an article" attributes ["OutgoingMessageInfoAttribute", "TextEntitiesMessageAttribute", "NotificationInfoMessageAttribute", "WebpagePreviewMessageAttribute"]
+REQUEST heading: draft true after flush true muted false text "" attributes ["OutgoingMessageInfoAttribute", "RichTextMessageAttribute"]
+REQUEST list: draft true after flush true muted false text "" attributes ["OutgoingMessageInfoAttribute", "RichTextMessageAttribute"]
+REQUEST divider: draft true after flush false muted true text "one\ntwo" attributes ["OutgoingMessageInfoAttribute", "TextEntitiesMessageAttribute", "NotificationInfoMessageAttribute", "WebpagePreviewMessageAttribute"]
+Test Case 'ChatHistoryMediaModeTests.testLabArticles' passed (3.635 seconds)
+Test Suite 'ChatHistoryMediaModeTests' passed at 2026-12-27 04:56:06.844
+Test Suite 'Selected tests' passed at 2026-12-27 04:56:06.845
+Test Suite 'Selected tests' passed at 2026-12-27 04:56:06.875
+Test Suite 'Selected tests' passed at 2026-12-27 04:56:06.895
+exit 0 after 69 s, command 1d1ab80da122e2cfb4bc4df6ee4ba142f000771b
