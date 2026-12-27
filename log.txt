@@ -1,2 +1,4 @@
-shot 09-forward
-exit 0 after 3 s, command 7952be5c6f7bad620d98f63f5e67af0f4d7b653f
+shot 10-attached
+shot 11-typed
+shot 12-sendmenu
+exit 0 after 8 s, command 6c7f3cf4719d75b2ab8310e21170351642a84ebb
