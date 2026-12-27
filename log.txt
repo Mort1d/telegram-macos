@@ -1,5 +1,7 @@
-shot 11-forward
-shot 12-menu
-shot 13-date
-shot 14-repeat
-exit 0 after 24 s, command ea1972bbc4a12bff14ebe3fff7ce5d307c3a7f62
+shot 15-everyday
+shot 16-scheduled
+shot 17-hover
+ecated-declaration>
+    Finished `release` profile [optimized] target(s) in 0.04s
+/home/runner/work/telegram-macos/telegram-macos/packages/TelegramHost/.build/out/Products/Debug-linux-x86_64/Telegram
+exit 0 after 10 s, command fe163c587ce683667b4d50ba9d9c96a52bc4cc98
