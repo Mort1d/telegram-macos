@@ -6,9 +6,9 @@ tree 154e390518261fafcae569ad07ef5e20182aebfb
  4 files changed, 24 insertions(+), 79 deletions(-)
 154bf065cdc353aeee3dd40e369d90f2d79e32aa0c09d1a28c671c180373a248  /home/runner/before/Tele
 0391ef91766436da3506cebfbb71d30fc2087b63a492cd894f7edfb9a72331cf  /home/runner/after/Teleg
-after1: the list after 15 checks
-before2: the list after 29 checks
-after1 done
-before2 done
-135 s
-exit 0 after 146 s, command 0444f393ddcdca093acca11ba7698e1ec90d312a
+after3: the list after 11 checks
+after2: the list after 11 checks
+after2 done
+after3 done
+107 s
+exit 0 after 108 s, command 9be4ac7b9d434514265cd25c4e3a6064710d0d3b
