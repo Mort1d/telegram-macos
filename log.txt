@@ -1,4 +1,2 @@
-14564 ./Telegram --root /home/runner/run-one/root --sample /home/runner/run-one/
-shot 02-list
-shot 03-a
-exit 0 after 2 s, command 2e849df6f59741c824cc9966335a2fe49885b440
+shot 04-alice
+exit 0 after 4 s, command b25aaedef02ac248efb9c622cc91372c7f952adf
