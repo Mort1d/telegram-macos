@@ -1,0 +1,40 @@
+name: leaks
+on:
+  push:
+    branches: [lab-leaks]
+permissions:
+  contents: read
+  actions: read
+jobs:
+  pages:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 60
+    strategy:
+      fail-fast: false
+      matrix:
+        shard: [0, 1, 2, 3, 4, 5, 6, 7]
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1
+        with:
+          persist-credentials: false
+          fetch-depth: 1
+      - name: Program
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          sudo apt-get update -qq
+          sudo apt-get install -y -qq libwebkit2gtk-4.1-0 libpipewire-0.3-0t64 libpulse0 libasound2t64 libxkbcommon-x11-0 mesa-vulkan-drivers xvfb fonts-dejavu fonts-noto-color-emoji bubblewrap xdg-dbus-proxy python3-numpy >/dev/null
+          sudo sysctl -w kernel.yama.ptrace_scope=0 kernel.apparmor_restrict_unprivileged_userns=0
+          gh run download $(cat lab/run) -R $GITHUB_REPOSITORY -n app-linux -D $HOME
+          tar -C $HOME -xf $HOME/app-linux.tar.zst && rm $HOME/app-linux.tar.zst
+          ls $HOME/app | head -40; LD_LIBRARY_PATH=$HOME/app/swift-lib:$HOME/app ldd $HOME/app/Telegram | grep -i "not found" || true
+      - name: Leaks
+        run: |
+          export LD_LIBRARY_PATH=$HOME/app/swift-lib:$HOME/app
+          PYTHONPATH=/usr/lib/python3/dist-packages /usr/bin/python3 -B lab/leaks.py --program $HOME/app/Telegram --host packages/TelegramHost --shard ${{ matrix.shard }} --shards 8 --jobs 3 --out leaks-${{ matrix.shard }}.jsonl
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: leaks-${{ matrix.shard }}
+          path: leaks-${{ matrix.shard }}.jsonl
+          retention-days: 5
