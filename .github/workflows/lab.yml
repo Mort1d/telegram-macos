@@ -1,0 +1,49 @@
+name: app
+on:
+  push:
+    branches: [lab-host]
+permissions:
+  contents: write
+  actions: read
+env:
+  CARGO_TERM_COLOR: never
+jobs:
+  app:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 350
+    steps:
+      - name: Room on the disk
+        run: sudo rm -rf /usr/local/lib/android /usr/share/dotnet /opt/ghc /usr/local/.ghcup /opt/hostedtoolcache/CodeQL /usr/share/swift; df -h / | tail -1
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1
+        with:
+          persist-credentials: false
+          fetch-depth: 1
+      - name: Lab files
+        run: cp -r lab $HOME/lab
+      - name: Packages
+        run: |
+          (curl -fsSL --retry 5 https://download.swift.org/swift-6.4.4-release/ubuntu2404/swift-6.4.4-RELEASE/swift-6.4.4-RELEASE-ubuntu24.04.tar.gz | sudo tar xz -C /opt) &
+          sudo apt-get update -qq
+          sudo apt-get install -y -qq clang-18 lld-18 llvm-18 cmake ninja-build meson nasm gperf make perl pkg-config gcc libasound2-dev libpulse-dev libpipewire-0.3-dev libglib2.0-dev libgbm-dev libdrm-dev libegl-dev libgl-dev zlib1g-dev libx11-dev libxcomposite-dev libxdamage-dev libxext-dev libxfixes-dev libxrandr-dev libxtst-dev libfontconfig-dev libfreetype-dev libxkbcommon-dev libxkbcommon-x11-dev libxcb1-dev libwebkit2gtk-4.1-dev mesa-vulkan-drivers fonts-noto-core fonts-noto-color-emoji xvfb xdotool x11-utils imagemagick >/dev/null
+          wait
+          echo "/opt/swift-6.4.4-RELEASE-ubuntu24.04/usr/bin" >> $GITHUB_PATH
+          rustup update stable --no-self-update >/dev/null && rustup default stable && rustc --version
+      - name: Wait for the tree
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          for i in $(seq 1 60); do
+            [ "$(gh api "repos/$GITHUB_REPOSITORY/actions/caches?key=warm-linux-22358d63989bc6c8b3acfacee267e2be8b2439d5" --jq .total_count)" = 1 ] && break; sleep 15
+          done
+          find . -mindepth 1 -maxdepth 1 -exec rm -rf {} +
+      - uses: actions/cache/restore@55cc8345863c7cc4c66a329aec7e433d2d1c52a9
+        with:
+          path: |
+            /home/runner/work/telegram-macos/telegram-macos
+            /home/runner/engine
+          key: warm-linux-22358d63989bc6c8b3acfacee267e2be8b2439d5
+          fail-on-cache-miss: true
+      - name: Steps
+        env:
+          LAB_TOKEN: ${{ github.token }}
+        run: git log -1 --format=%H; df -h / | tail -1; bash $HOME/lab/loop.sh app
