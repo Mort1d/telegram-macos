@@ -1,33 +1,14 @@
-tree 154e390518261fafcae569ad07ef5e20182aebfb 2026-12-27T08:40:30+04:00
- 411869a86767ef95c17ab6398cb04ed27016e7f1 packages/Loom (411869a)
- M submodules/telegram-ios
-?? build.log
- .../Sources/TelegramHelpers/OfflineAccountSeed.swift              | 8 ++++----
- 1 file changed, 4 insertions(+), 4 deletions(-)
-build of loom: exit 0, 1874 s
-  Downloaded thiserror v1.0.69
-  Downloaded thiserror-impl v1.0.69
-  Downloaded thiserror-impl v2.0.17
-  Downloaded thiserror v2.0.17
-  Downloaded thiserror v2.0.21
-  Downloaded thiserror-impl v2.0.21
-  Downloaded quick-error v2.0.1
-  Downloaded quick-error v1.2.3
-[63/1519] Building CXX object CMakeFiles/tg_owt.dir/build/x64/sources/tg_owt/src/api/rtc_error.cc.o
-[647/1519] Building CXX object CMakeFiles/tg_owt.dir/build/x64/sources/tg_owt/src/modules/rtp_rtcp/source/forward_error_correction_internal.cc.o
-[650/1519] Building CXX object CMakeFiles/tg_owt.dir/build/x64/sources/tg_owt/src/modules/rtp_rtcp/source/forward_error_correction.cc.o
-[735/1519] Building CXX object CMakeFiles/tg_owt.dir/build/x64/sources/tg_owt/src/modules/sframe/sframe_decrypt_error_reporter.cc.o
-[776/1519] Building CXX object CMakeFiles/tg_owt.dir/build/x64/sources/tg_owt/src/modules/video_coding/include/video_error_codes_utils.cc.o
-[824/1519] Building CXX object CMakeFiles/tg_owt.dir/build/x64/sources/tg_owt/src/net/dcsctp/packet/chunk/error_chunk.cc.o
-[839/1519] Building CXX object CMakeFiles/tg_owt.dir/build/x64/sources/tg_owt/src/net/dcsctp/packet/error_cause/cookie_received_while_shutting_down_cause.cc.o
-[840/1519] Building CXX object CMakeFiles/tg_owt.dir/build/x64/sources/tg_owt/src/net/dcsctp/packet/error_cause/error_cause.cc.o
-[841/1519] Building CXX object CMakeFiles/tg_owt.dir/build/x64/sources/tg_owt/src/net/dcsctp/packet/error_cause/invalid_mandatory_parameter_cause.cc.o
-[842/1519] Building CXX object CMakeFiles/tg_owt.dir/build/x64/sources/tg_owt/src/net/dcsctp/packet/error_cause/invalid_stream_identifier_cause.cc.o
-[843/1519] Building CXX object CMakeFiles/tg_owt.dir/build/x64/sources/tg_owt/src/net/dcsctp/packet/error_cause/missing_mandatory_parameter_cause.cc.o
-[844/1519] Building CXX object CMakeFiles/tg_owt.dir/build/x64/sources/tg_owt/src/net/dcsctp/packet/error_cause/no_user_data_cause.cc.o
-grep: write error: Broken pipe
-  Downloaded gtk v0.18.2
-    Finished `release` profile [optimized] target(s) in 0.94s
-/home/runner/work/telegram-macos/telegram-macos/packages/TelegramHost/.build/out/Products/Debug-linux-x86_64/Telegram
--rwxr-xr-x 1 runner runner 992159312 Dec 27 05:48 packages/TelegramHost/.build/debug/Telegram
-exit 0 after 1875 s, command a2a986d0ae1195e381ac275127cf09b71c1f4417
+/home/runner/work/telegram-macos/telegram-macos/packages/TelegramHost/.build/out/Products/Debug-linux-x86_64
+3.5G	/home/runner/work/telegram-macos/telegram-macos/packages/TelegramHost/.build/out/Products/Debug-linux-x86_64
+/dev/root       145G   59G   86G  41% /
+cp: warning: behavior of -n is non-portable and may change in future; use --update=none instead
+cp: warning: behavior of -n is non-portable and may change in future; use --update=none instead
+cp: warning: behavior of -n is non-portable and may change in future; use --update=none instead
+cp: warning: behavior of -n is non-portable and may change in future; use --update=none instead
+2.0G	/home/runner/before
+ 3 files changed, 20 insertions(+), 75 deletions(-)
+window 10485760 after 9 s
+shot 01-list
+The system keyring can't keep the key of the databases, so /home/runner/run-before/root holds it unprotected
+2026-12-27 05:53:45.828 Telegram[75148:ada796c0] Loom checkout prelude: 1557:79: expected identifier
+exit 0 after 28 s, command 634c9b8459d7bd53b9be342f15a2aa016e3f9b13
