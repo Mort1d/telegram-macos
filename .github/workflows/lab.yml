@@ -1,0 +1,53 @@
+name: tests
+on:
+  push:
+    branches: [lab-tests]
+permissions:
+  contents: write
+env:
+  CARGO_TERM_COLOR: never
+  GIT_HTTP_LOW_SPEED_LIMIT: "1"
+  GIT_HTTP_LOW_SPEED_TIME: "60"
+jobs:
+  tests:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 350
+    steps:
+      - name: Room on the disk
+        run: sudo rm -rf /usr/local/lib/android /usr/share/dotnet /opt/ghc /usr/local/.ghcup /opt/hostedtoolcache/CodeQL /usr/share/swift; df -h / | tail -1; nproc; free -g | head -2
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1
+        with:
+          persist-credentials: false
+          fetch-depth: 50
+      - name: Packages
+        run: |
+          (curl -fsSL --retry 5 https://download.swift.org/swift-6.4.4-release/ubuntu2404/swift-6.4.4-RELEASE/swift-6.4.4-RELEASE-ubuntu24.04.tar.gz | sudo tar xz -C /opt) &
+          sudo apt-get update -qq
+          sudo apt-get install -y -qq clang-18 lld-18 llvm-18 cmake ninja-build meson nasm gperf make perl pkg-config gcc libasound2-dev libpulse-dev libpipewire-0.3-dev libglib2.0-dev libgbm-dev libdrm-dev libegl-dev libgl-dev zlib1g-dev libx11-dev libxcomposite-dev libxdamage-dev libxext-dev libxfixes-dev libxrandr-dev libxtst-dev libfontconfig-dev libfreetype-dev libxkbcommon-dev libxkbcommon-x11-dev libxcb1-dev libwebkit2gtk-4.1-dev >/dev/null
+          wait
+          echo "/opt/swift-6.4.4-RELEASE-ubuntu24.04/usr/bin" >> $GITHUB_PATH
+          rustup update stable --no-self-update >/dev/null && rustup default stable && rustc --version
+      - name: Submodules
+        run: |
+          for try in 1 2 3 4; do
+            git -c url.https://github.com/.insteadOf=git@github.com: submodule update --init --depth 1 -- packages/Loom third-party/widget-sandbox submodules/tlottie submodules/tg_owt submodules/tgcalls submodules/libprisma submodules/tinyasr && break
+            [ $try = 4 ] && exit 1; sleep 10
+          done
+          rm -rf submodules/telegram-ios
+          git clone -q --filter=blob:none --single-branch --branch loom-macos-pin https://github.com/TelegramMessenger/Telegram-iOS.git submodules/telegram-ios
+          git -C submodules/telegram-ios -c url.https://github.com/.insteadOf=git@github.com: submodule update --init -- third-party/mtproto-engine third-party/td/td
+      - name: Engine
+        run: |
+          python3 -B tools/engine/stage.py $HOME/engine > stage.log 2>&1 || { tail -40 stage.log; exit 1; }
+          rm -rf $HOME/engine/cache/lean-4.36.0; tail -3 stage.log
+          (cd $HOME/engine/native && cargo build --release 2>&1 | tail -3)
+      - name: Tests of the chat
+        continue-on-error: true
+        run: |
+          export TELEGRAM_ENGINE=$HOME/engine
+          swift build --build-tests --package-path packages/ChatUI --scratch-path $HOME/chatui > build.log 2>&1; code=$?
+          grep -E "error:|warning: unre|Compiling|Build complete" build.log | tail -5; grep -A6 "error:" build.log | head -60; df -h / | tail -1; exit $code
+      - name: Steps
+        env:
+          LAB_TOKEN: ${{ github.token }}
+        run: bash lab/loop.sh tests
